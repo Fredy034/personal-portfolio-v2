@@ -6,6 +6,7 @@ const EducationData = [
       es: 'Profesional en Ingeniería Informática',
     },
     school: 'Institución Universitaria de Envigado (IUE)',
+    link: 'https://www.iue.edu.co/',
     date: {
       en: '02/2021 - 08/2025',
       es: '02/2021 - 08/2025',
@@ -24,6 +25,7 @@ const EducationData = [
       es: 'Curso de Inglés',
     },
     school: 'Language Centers Network (LCN Idiomas)',
+    link: 'https://lcnidiomas.edu.co/',
     date: {
       en: '08/2020 - 05/2024',
       es: '08/2020 - 05/2024',
@@ -40,6 +42,7 @@ const EducationData = [
       es: 'Técnico en Desarrollo de Software',
     },
     school: 'Servicio Nacional de Aprendizaje (SENA)',
+    link: 'https://www.sena.edu.co/',
     date: {
       en: '02/2019 - 11/2020',
       es: '02/2019 - 11/2020',

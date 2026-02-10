@@ -200,6 +200,32 @@
   margin-bottom: 4px;
 }
 
+.courses-toggle-btn {
+  margin-top: 18px;
+  margin-left: 45px;
+  padding: 0;
+  border: none;
+  background: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-5);
+  font-weight: var(--fw-300);
+  cursor: pointer;
+  transition: var(--transition-1);
+  border-bottom: 1px solid var(--eerie-black-2);
+}
+
+.courses-toggle-btn:hover {
+  color: var(--vegas-gold);
+  border-bottom-color: var(--vegas-gold);
+}
+
+.courses-toggle-btn:active {
+  color: var(--vegas-gold);
+}
+
 /* responsive larger than 580px screen */
 @media (min-width: 580px) {
   .timeline-list {
@@ -231,6 +257,9 @@
     height: 8px;
     width: 8px;
     left: -43px;
+  }
+  .courses-toggle-btn {
+    margin-left: 65px;
   }
 }
 

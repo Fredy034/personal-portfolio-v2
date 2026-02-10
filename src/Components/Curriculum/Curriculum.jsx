@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { translateCourses, translateEducation, translateExperience } from '../../helpers/translate';
 import { usePageContext } from '../PageContext';
@@ -7,10 +8,13 @@ import { CoursesData, EducationData, ExperienceData } from './curriculumData';
 const Curriculum = () => {
   const { t, i18n } = useTranslation();
   const { activePage } = usePageContext();
+  const [showAllCourses, setShowAllCourses] = useState(false);
 
   const Education = translateEducation(EducationData, i18n.language);
   const Experience = translateExperience(ExperienceData, i18n.language);
   const Courses = translateCourses(CoursesData, i18n.language);
+  // const visibleCourses = showAllCourses ? Courses : Courses.slice(0, 6);
+  const visibleCourses = Courses;
 
   return (
     <article className={`resume${activePage === 'curriculum' ? ' active' : ''}`}>
@@ -69,7 +73,7 @@ const Curriculum = () => {
                         <ul key={index} className='timeline-text-list'>
                           <li className='timeline-text-list-item'>{line.trim()}</li>
                         </ul>
-                      )
+                      ),
                     )}
                   </div>
                   {/* Aptitudes */}
@@ -98,7 +102,19 @@ const Curriculum = () => {
               <div className='timeline-title'>
                 <h4 className='h4 timeline-item-title'>{education.title}</h4>
                 <span className='dot'></span>
-                <span className='timeline-item-subtitle'>{education.school}</span>
+                {education.link ? (
+                  <a
+                    href={education.link}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    onClick={(e) => e.stopPropagation()}
+                    className='timeline-item-link'
+                  >
+                    <span className='timeline-item-subtitle'>{education.school}</span>
+                  </a>
+                ) : (
+                  <span className='timeline-item-subtitle'>{education.school}</span>
+                )}
               </div>
               <div className='timeline-year'>
                 <i className='fa-regular fa-calendar-days'></i>
@@ -133,7 +149,7 @@ const Curriculum = () => {
         </div>
 
         <ol className='timeline-list'>
-          {Courses.map((course, index) => (
+          {visibleCourses.map((course, index) => (
             <a
               href={course.url}
               target='_blank'
@@ -155,6 +171,11 @@ const Curriculum = () => {
             </a>
           ))}
         </ol>
+        {/* {Courses.length > 6 && (
+          <button type='button' className='courses-toggle-btn' onClick={() => setShowAllCourses((prev) => !prev)}>
+            {showAllCourses ? t('curriculum-show-less') : t('curriculum-show-more')}
+          </button>
+        )} */}
       </section>
 
       <section className='full-resume'>
