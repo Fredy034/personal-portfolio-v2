@@ -166,6 +166,19 @@ const ExperienceData = [
 const CoursesData = [
   {
     title: {
+      es: 'Curso de Principios SOLID en C# y .NET',
+      en: 'SOLID Principles Course in C# and .NET',
+    },
+    provider: 'Platzi',
+    image: '/assets/courses/platzi-full.svg',
+    date: {
+      es: 'Feb. 2026',
+      en: 'Feb. 2026',
+    },
+    url: 'https://platzi.com/p/fhquintero/curso/4761-solid-csharp-net/diploma/detalle/',
+  },
+  {
+    title: {
       es: 'Curso de Creación de Agentes Avanzados con Microsoft Copilot Studio',
       en: 'Advanced Agents Creation Course with Microsoft Copilot Studio',
     },
