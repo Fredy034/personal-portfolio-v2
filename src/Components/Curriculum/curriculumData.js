@@ -166,6 +166,19 @@ const ExperienceData = [
 const CoursesData = [
   {
     title: {
+      es: 'Curso de Unit Testing con C# y .NET',
+      en: 'Unit Testing Course with C# and .NET',
+    },
+    provider: 'Platzi',
+    image: '/assets/courses/platzi-full.svg',
+    date: {
+      es: 'Mar. 2026',
+      en: 'Mar. 2026',
+    },
+    url: 'https://platzi.com/p/fhquintero/curso/7995-unit-testing-csharp/diploma/detalle/',
+  },
+  {
+    title: {
       es: 'Curso de Principios SOLID en C# y .NET',
       en: 'SOLID Principles Course in C# and .NET',
     },
