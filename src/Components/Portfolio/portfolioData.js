@@ -1,5 +1,33 @@
 const ProjectsData = [
   {
+    demo: 'https://monity.insforge.site/',
+    github: 'https://github.com/Fredy034/monity',
+    figma: '',
+    title: {
+      en: 'Monity - Personal Finance App',
+      es: 'Monity - App de Finanzas Personales',
+    },
+    date: '2026',
+    made: {
+      en: 'Personal Project',
+      es: 'Proyecto Personal',
+    },
+    description: {
+      en: 'Monity is a personal finance application designed to help users manage their finances effectively. The app provides features such as expense tracking, budgeting, and financial goal setting, allowing users to take control of their financial health and make informed decisions about their money.',
+      es: 'Monity es una aplicación de finanzas personales diseñada para ayudar a los usuarios a gestionar sus finanzas de manera efectiva. La aplicación ofrece funciones como seguimiento de gastos, presupuestos y establecimiento de metas financieras, lo que permite a los usuarios tomar el control de su salud financiera y tomar decisiones informadas sobre su dinero.',
+    },
+    category: [
+      'Web Development',
+      'ReactJS',
+      'NextJS',
+      'TypeScript',
+      'Tailwind',
+      'InsForge',
+      'Finance'
+    ],
+    image: '/images/thumbnails/monity-lp.png',
+  },
+  {
     demo: 'https://codejourney.netlify.app/',
     github: 'https://github.com/Fredy034',
     figma: '',
