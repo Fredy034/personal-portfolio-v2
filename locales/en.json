@@ -59,7 +59,14 @@
   "portfolio-click-title-3": "View Figma",
 
   "resources-title": "Resources",
-  "resources-text-1": "Here you will find a collection of useful resources that I have selected to help you in your learning and professional development. These resources include tutorials, articles, tools, and libraries that I consider valuable for any web developer. My goal is to share knowledge and facilitate access to materials that can enrich your experience in the world of web development. Feel free to explore and use these links to enhance your skills and knowledge.",
+  "resources-text-1": "A collection of tools and references for building web projects. Browse guides, interface assets, and tools for checking browser support, sketching a database, or testing a regular expression.",
+  "resources-search": "Search resources",
+  "resources-all": "All",
+  "resources-frontend": "Frontend",
+  "resources-design": "Design and UI",
+  "resources-data": "Data and diagrams",
+  "resources-tools": "Developer tools",
+  "resources-empty": "No resources match your search.",
 
   "contact-email-link": "Email",
   "contact-title": "Contact",

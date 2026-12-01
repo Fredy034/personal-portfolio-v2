@@ -1,63 +1,69 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { translateResources } from '../../helpers/translate';
 import { usePageContext } from '../PageContext';
 import './Resources.css';
-import { resourcesData } from './resourcesData';
+import { resourceCategories, resourcesData } from './resourcesData';
+
+const normalize = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 const Resources = () => {
   const { t, i18n } = useTranslation();
   const { activePage } = usePageContext();
-  const [openFolders, setOpenFolders] = useState({});
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState('all');
 
-  const resources = translateResources(resourcesData, i18n.language);
+  const language = i18n.language === 'es' ? 'es' : 'en';
+  const terms = normalize(query).trim().split(/\s+/);
+  const visibleResources = resourcesData.filter((resource) => {
+    const searchable = normalize([
+      resource.name,
+      ...resource.tags,
+      resource.description[language],
+      t('resources-' + resource.category),
+    ].join(' '));
 
-  const toggleFolder = (id) => {
-    setOpenFolders((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
+    return (category === 'all' || resource.category === category) && terms.every((term) => searchable.includes(term));
+  });
 
   return (
     <article className={`resources${activePage === 'resources' ? ' active' : ''}`}>
       <header>
         <h2 className='h2 article-title'>{t('resources-title')}</h2>
       </header>
-      <section className='about-text'>
-        <p>{t('resources-text-1')}</p>
-      </section>
-
-      <section className='resources-list'>
-        {resources.map((resource) => (
-          <div key={resource.id} className={`resource-folder ${openFolders[resource.id] ? 'open' : ''}`}>
-            <button
-              className={`folder-row ${openFolders[resource.id] ? 'open' : ''}`}
-              onClick={() => toggleFolder(resource.id)}
-              aria-expanded={!!openFolders[resource.id]}
-            >
-              <div className='folder-header'>
-                <span className='folder-icon'>
-                  <i className={`fa-solid fa-folder${openFolders[resource.id] ? '-open' : ''}`} aria-hidden='true'></i>
-                </span>
-                <span className='folder-name'>{resource.title}</span>
-                <span className='folder-count'>{resource.links.length}</span>
-              </div>
-              <p className='resource-description'>{resource.description}</p>
+      <p className='about-text'>{t('resources-text-1')}</p>
+      <div className='resource-controls'>
+        <label htmlFor='resource-search'>{t('resources-search')}</label>
+        <input id='resource-search' type='search' value={query} onChange={(event) => setQuery(event.target.value)} />
+        <div className='resource-filters'>
+          {['all', ...resourceCategories].map((filter) => (
+            <button key={filter} type='button' aria-pressed={category === filter} onClick={() => setCategory(filter)}>
+              {t('resources-' + filter)}
             </button>
-
-            <div className={`folder-contents ${openFolders[resource.id] ? 'visible' : ''}`}>
-              <ul className='resource-files'>
-                {resource.links.map((link, index) => (
-                  <li key={index} className='file-item'>
-                    <img className='file-icon' src={link.icon} alt='' aria-hidden='true' />
-                    <a href={link.url} target='_blank' rel='noopener noreferrer' className='file-link'>
-                      {link.description}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        ))}
-      </section>
+          ))}
+        </div>
+      </div>
+      <div aria-live='polite'>
+        {visibleResources.length === 0 ? (
+          <p className='about-text'>{t('resources-empty')}</p>
+        ) : (
+          <ul className='resource-grid'>
+            {visibleResources.map((resource) => (
+              <li key={resource.url} className='resource-card'>
+                <h3 className='h4'>
+                  <a href={resource.url} target='_blank' rel='noopener noreferrer'>
+                    {resource.name}
+                    <i className='fa-solid fa-arrow-up-right-from-square' aria-hidden='true'></i>
+                  </a>
+                </h3>
+                <p>{resource.description[language]}</p>
+                <ul className='resource-tags'>
+                  {resource.tags.map((tag) => <li key={tag}>{tag}</li>)}
+                </ul>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
     </article>
   );
 };

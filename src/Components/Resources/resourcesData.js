@@ -1,91 +1,193 @@
-const resourcesData = [
+export const resourceCategories = ['frontend', 'design', 'data', 'tools'];
+
+export const resourcesData = [
   {
-    id: 1,
-    title: {
-      en: 'Artificial Intelligence',
-      es: 'Inteligencia Artificial',
-    },
-    description: {
-      en: 'Explore the latest advancements in AI, including machine learning, neural networks, and natural language processing.',
-      es: 'Explora los últimos avances en IA, incluyendo aprendizaje automático, redes neuronales y procesamiento de lenguaje natural.',
-    },
-    links: [
-      {
-        description: {
-          en: 'OpenAI - ChatGPT',
-          es: 'OpenAI - ChatGPT',
-        },
-        url: 'https://chatgpt.com/',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png',
-      },
-    ],
+    name: 'Can I Use',
+    url: 'https://caniuse.com/',
+    category: 'frontend',
+    tags: ['CSS', 'HTML', 'Browser compatibility'],
+    description: { es: 'Consulta qué navegadores admiten una función web.', en: 'Check which browsers support a web feature.' },
   },
   {
-    id: 2,
-    title: {
-      en: 'Artificial Intelligence',
-      es: 'Inteligencia Artificial',
-    },
-    description: {
-      en: 'Explore the latest advancements in AI, including machine learning, neural networks, and natural language processing.',
-      es: 'Explora los últimos avances en IA, incluyendo aprendizaje automático, redes neuronales y procesamiento de lenguaje natural.',
-    },
-    links: [
-      {
-        description: {
-          en: 'OpenAI - ChatGPT',
-          es: 'OpenAI - ChatGPT',
-        },
-        url: 'https://chatgpt.com/',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png',
-      },
-      {
-        description: {
-          en: 'OpenAI - ChatGPT',
-          es: 'OpenAI - ChatGPT',
-        },
-        url: 'https://chatgpt.com/',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png',
-      },
-      {
-        description: {
-          en: 'OpenAI - ChatGPT',
-          es: 'OpenAI - ChatGPT',
-        },
-        url: 'https://chatgpt.com/',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png',
-      },
-    ],
+    name: 'Chrome for Developers',
+    url: 'https://developer.chrome.com/',
+    category: 'frontend',
+    tags: ['Chrome', 'DevTools', 'Web APIs'],
+    description: { es: 'Guías sobre la plataforma web y las herramientas de Chrome.', en: 'Guides to the web platform and Chrome DevTools.' },
   },
   {
-    id: 3,
-    title: {
-      en: 'Artificial Intelligence',
-      es: 'Inteligencia Artificial',
-    },
-    description: {
-      en: 'Explore the latest advancements in AI, including machine learning, neural networks, and natural language processing.',
-      es: 'Explora los últimos avances en IA, incluyendo aprendizaje automático, redes neuronales y procesamiento de lenguaje natural.',
-    },
-    links: [
-      {
-        description: {
-          en: 'OpenAI - ChatGPT',
-          es: 'OpenAI - ChatGPT',
-        },
-        url: 'https://chatgpt.com/',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png',
-      },
-      {
-        description: {
-          en: 'OpenAI - ChatGPT',
-          es: 'OpenAI - ChatGPT',
-        },
-        url: 'https://chatgpt.com/',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png',
-      },
-    ],
+    name: 'React.js Wiki',
+    url: 'https://www.reactjs.wiki/',
+    category: 'frontend',
+    tags: ['React', 'JavaScript'],
+    description: { es: 'Repasa conceptos de React con preguntas y respuestas en español.', en: 'Review React concepts through questions and answers in Spanish.' },
+  },
+  {
+    name: 'MDN Web Docs',
+    url: 'https://developer.mozilla.org/es/',
+    category: 'frontend',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    description: { es: 'Consulta la sintaxis, los ejemplos y la compatibilidad de las tecnologías web.', en: 'Look up syntax, examples, and browser support for web technologies.' },
+  },
+  {
+    name: 'CSS-Tricks',
+    url: 'https://css-tricks.com/',
+    category: 'frontend',
+    tags: ['CSS', 'Layout'],
+    description: { es: 'Encuentra guías y ejemplos para resolver problemas de maquetación en CSS.', en: 'Find guides and examples for solving CSS layout problems.' },
+  },
+  {
+    name: 'Responsively App',
+    url: 'https://responsively.app/',
+    category: 'frontend',
+    tags: ['Responsive design', 'Testing'],
+    description: { es: 'Previsualiza una página en varios tamaños de pantalla a la vez.', en: 'Preview a page at several screen sizes side by side.' },
+  },
+  {
+    name: 'Angular',
+    url: 'https://angular.dev/',
+    category: 'frontend',
+    tags: ['Angular', 'TypeScript', 'Docs'],
+    description: { es: 'Consulta la documentación oficial y practica Angular con tutoriales interactivos.', en: 'Read the official docs and practice Angular with interactive tutorials.' },
+  },
+  {
+    name: 'Lucide',
+    url: 'https://lucide.dev/',
+    category: 'design',
+    tags: ['Icons', 'SVG'],
+    description: { es: 'Encuentra iconos para interfaces y personaliza su trazo.', en: 'Find interface icons and customize their stroke.' },
+  },
+  {
+    name: 'Svgl',
+    url: 'https://svgl.app/',
+    category: 'design',
+    tags: ['Logos', 'SVG'],
+    description: { es: 'Busca logos de tecnologías y marcas en formato SVG.', en: 'Browse technology and brand logos in SVG format.' },
+  },
+  {
+    name: 'fffuel',
+    url: 'https://www.fffuel.co/',
+    category: 'design',
+    tags: ['SVG', 'Patterns'],
+    description: { es: 'Genera fondos, patrones y otras formas en SVG.', en: 'Generate SVG backgrounds, patterns, and shapes.' },
+  },
+  {
+    name: 'Heroicons',
+    url: 'https://heroicons.com/',
+    category: 'design',
+    tags: ['Icons', 'SVG'],
+    description: { es: 'Explora iconos SVG en variantes de contorno y relleno.', en: 'Browse outline and solid SVG icons.' },
+  },
+  {
+    name: 'unDraw',
+    url: 'https://undraw.co/',
+    category: 'design',
+    tags: ['Illustrations', 'SVG'],
+    description: { es: 'Busca ilustraciones y ajusta su color al de tu interfaz.', en: 'Find illustrations and match their accent color to your interface.' },
+  },
+  {
+    name: 'Coolors',
+    url: 'https://coolors.co/',
+    category: 'design',
+    tags: ['Color', 'Palettes'],
+    description: { es: 'Genera paletas y fija los colores que quieras conservar.', en: 'Generate palettes and lock the colors you want to keep.' },
+  },
+  {
+    name: 'Squoosh',
+    url: 'https://squoosh.app/',
+    category: 'design',
+    tags: ['Images', 'Compression', 'WebP'],
+    description: { es: 'Comprime imágenes y compara el tamaño y la calidad antes de exportarlas.', en: 'Compress images and compare file size and quality before exporting.' },
+  },
+  {
+    name: 'Color Contrast Checker',
+    url: 'https://color-contrast.incluud.dev/',
+    category: 'design',
+    tags: ['Color', 'Accessibility', 'WCAG'],
+    description: { es: 'Comprueba el contraste entre el texto y el fondo según los criterios WCAG.', en: 'Check foreground and background contrast against WCAG criteria.' },
+  },
+  {
+    name: 'drawDB',
+    url: 'https://www.drawdb.app/',
+    category: 'data',
+    tags: ['SQL', 'Database'],
+    description: { es: 'Dibuja esquemas de bases de datos y exporta su definición SQL.', en: 'Draw database schemas and export their SQL definitions.' },
+  },
+  {
+    name: 'Mermaid Live Editor',
+    url: 'https://mermaid.live/',
+    category: 'data',
+    tags: ['Diagrams', 'Docs'],
+    description: { es: 'Escribe diagramas con sintaxis Mermaid y previsualízalos al instante.', en: 'Write diagrams in Mermaid syntax and preview them as you type.' },
+  },
+  {
+    name: 'quicktype',
+    url: 'https://quicktype.io/',
+    category: 'data',
+    tags: ['JSON', 'TypeScript', 'C#'],
+    description: { es: 'Genera tipos a partir de JSON para TypeScript, C# y otros lenguajes.', en: 'Generate types from JSON for TypeScript, C#, and other languages.' },
+  },
+  {
+    name: 'JSON Crack',
+    url: 'https://jsoncrack.com/editor',
+    category: 'data',
+    tags: ['JSON', 'Graphs'],
+    description: { es: 'Visualiza la estructura de un JSON como un gráfico interactivo.', en: 'Explore a JSON structure as an interactive graph.' },
+  },
+  {
+    name: 'Random User Generator',
+    url: 'https://randomuser.me/',
+    category: 'data',
+    tags: ['API', 'JSON', 'Mock data'],
+    description: { es: 'Obtén perfiles ficticios para probar listas, tarjetas y formularios.', en: 'Get fictional user profiles for testing lists, cards, and forms.' },
+  },
+  {
+    name: 'SQL Playground',
+    url: 'https://sqlplayground.app/',
+    category: 'data',
+    tags: ['SQL', 'Database', 'Queries'],
+    description: { es: 'Practica consultas SQL en un entorno de pruebas en el navegador.', en: 'Practice SQL queries in a browser-based sandbox.' },
+  },
+  {
+    name: 'npm trends',
+    url: 'https://npmtrends.com/',
+    category: 'tools',
+    tags: ['npm', 'JavaScript'],
+    description: { es: 'Compara el historial de descargas de paquetes de npm.', en: 'Compare download histories for npm packages.' },
+  },
+  {
+    name: 'readme.so',
+    url: 'https://readme.so/',
+    category: 'tools',
+    tags: ['Markdown', 'Docs'],
+    description: { es: 'Arma un README por secciones y exporta el Markdown.', en: 'Assemble a README section by section and export the Markdown.' },
+  },
+  {
+    name: 'Commitlint Online',
+    url: 'https://commitlint.io/',
+    category: 'tools',
+    tags: ['Git', 'Conventional Commits'],
+    description: { es: 'Comprueba si un mensaje de commit cumple las reglas de Commitlint.', en: 'Check whether a commit message follows Commitlint rules.' },
+  },
+  {
+    name: 'regex101',
+    url: 'https://regex101.com/',
+    category: 'tools',
+    tags: ['Regex', 'Testing'],
+    description: { es: 'Prueba expresiones regulares y revisa cómo coincide cada parte del patrón.', en: 'Test regular expressions and inspect how each part of the pattern matches.' },
+  },
+  {
+    name: 'Web Code Tools',
+    url: 'https://webcode.tools/',
+    category: 'tools',
+    tags: ['HTML', 'CSS', 'Metadata'],
+    description: { es: 'Genera fragmentos de HTML y CSS, incluidas etiquetas para compartir páginas.', en: 'Generate HTML and CSS snippets, including metadata for sharing pages.' },
+  },
+  {
+    name: 'SWC Playground',
+    url: 'https://swc.rs/playground',
+    category: 'tools',
+    tags: ['JavaScript', 'TypeScript', 'Compiler'],
+    description: { es: 'Prueba la transformación de código JavaScript o TypeScript con SWC.', en: 'Try transforming JavaScript or TypeScript with SWC.' },
   },
 ];
-
-export { resourcesData };
