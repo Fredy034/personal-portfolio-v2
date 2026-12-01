@@ -18,14 +18,14 @@
   "sidebar-aviability-3": "Limited time",
 
   "about-title": "About Me",
-  "about-text-1": "I am a passionate frontend developer dedicated to creating engaging and functional web experiences. I specialize in technologies such as HTML, CSS, and JavaScript, and have experience working with modern frameworks like React and Angular. I enjoy tackling new challenges and constantly learning to improve my skills and stay up-to-date with the latest trends in web development.",
-  "about-text-2": "In addition to my technical skills, I consider myself a creative and detail-oriented person. I enjoy collaborating with multidisciplinary teams to contribute innovative ideas and effective solutions. My goal is to create web applications that are not only visually appealing but also intuitive and accessible to all users.",
+  "about-text-1": "I’m Fredy, a computer engineer and full-stack developer. My favorite part of web development is taking an idea far enough that someone can actually use it. I enjoy getting the details of the interface right, figuring out what happens behind it, and learning something new along the way. Frontend is where I feel most at home, and I’m also curious about what happens on the server.",
+  "about-text-2": "I work as a systems analyst at Postobón, where I help other teams build and maintain the applications they use every day. I like hearing how people work before deciding what to build. I also enjoy working with people who see the same problem from a different angle and paying attention to the details that make an application easier to use. If you have an idea or want to talk about working together, get in touch.",
   "about-subtitle-1": "What I'm doing",
   "about-subtitle-2": "Testimonials",
   "about-subtitle-3": "Clients",
 
   "skills-title": "Skills",
-  "skills-text-1": "In my journey as a frontend developer, I have specialized in a set of modern technologies that allow me to create interactive, accessible, and maintainable experiences. Through my knowledge of languages, frameworks, and design and deployment tools, I can take an idea from concept to production with high quality and performance. These are some of the technologies I work with:",
+  "skills-text-1": "Frontend is my favorite part, but I like following a feature all the way from what someone sees on screen to how their data gets saved. At work I usually reach for Angular, .NET, and SQL Server. I also use React and Next.js for personal projects.",
   "skills-subtitle-1": "Other Technologies",
 
   "curriculum-title": "Curriculum",
@@ -45,7 +45,7 @@
   "portfolio-filter-4": "Desktop Development",
   "portfolio-call-title": "Do you have any project in mind?",
   "portfolio-call-text": "I can make it real, let's work together.",
-  "portfolio-call-subject": "I'm ineterested on working with you in a project",
+  "portfolio-call-subject": "I’d like to work with you on a project",
   "portfolio-project-date": "Developed in",
   "portfolio-subtitle-1": "View full project archive",
   "portfolio-modal-title": "All my projects",
@@ -61,10 +61,11 @@
   "resources-title": "Resources",
   "resources-text-1": "Here you will find a collection of useful resources that I have selected to help you in your learning and professional development. These resources include tutorials, articles, tools, and libraries that I consider valuable for any web developer. My goal is to share knowledge and facilitate access to materials that can enrich your experience in the world of web development. Feel free to explore and use these links to enhance your skills and knowledge.",
 
+  "contact-email-link": "Email",
   "contact-title": "Contact",
   "contact-subtitle-1": "Contact Form",
   "contact-placeholder-1": "Full name",
   "contact-placeholder-2": "Email address",
-  "contact-placeholder-3": "Your Message",
+  "contact-placeholder-3": "Your message",
   "contact-button": "Send Message"
 }

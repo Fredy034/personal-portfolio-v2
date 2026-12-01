@@ -73,8 +73,8 @@ const ExperienceData = [
       es: 'Presencial',
     },
     description: {
-      en: 'Supported the IT department in various strategic initiatives: \nParticipated in the development of the internal “IT Needs Managment” application (Angular, .NET Core, SQL Server, Azure DevOps), focusing on feature implementation, production deployment, and end-user training. \nContributed to “DSD Master Data”, implementing Azure B2C with Angular and developing both frontend and backend in .NET Core, integrated with SQL Server and SAP HANA. \nAssisted in migrating the “Physical Inventory Optimization” project from Angular v14 to v19, ensuring compatibility and stability. \nTook part in Phase 1 of “At Your Service” (Angular 19, .NET Core 8, SQL Server), working under Scrum methodology and implementing new features and Azure B2C integrations. \nProvided support for RFI and RFP processes to evaluate and select technology vendors.',
-      es: 'Apoyé al área de TI en diversas iniciativas estratégicas: \nParticipé en el desarrollo de la aplicación interna “Gestión de Necesidades TI” (Angular, .NET Core, SQL Server, Azure DevOps), con énfasis en la implementación de funcionalidades, el despliegue en entorno productivo y la capacitación de usuarios.\nContribuí en “Maestras DSD”, implementando Azure B2C con Angular y desarrollando frontend y backend en .NET Core, integrados con SQL Server y SAP HANA. \nApoyé en la migración del proyecto “Optimización de Toma de Inventario Físico” de Angular v14 a v19, garantizando compatibilidad y estabilidad. \nParticipé en la Fase 1 de “A tu Servicio” (Angular 19, .NET Core 8, SQL Server), trabajando bajo la metodología Scrum e implementando funcionalidades e integraciones con Azure B2C. \nBrindé soporte en los procesos de RFI y RFP para la evaluación y selección de proveedores tecnológicos.',
+      en: 'Helped build the internal IT Requirements Management application with Angular, .NET Core, SQL Server, and Azure DevOps. Implemented features, supported deployments, and trained users.\nBuilt frontend and backend components for DSD Master Data, integrating Azure AD B2C authentication, SQL Server, and SAP HANA.\nSupported the migration of the physical inventory application from Angular 14 to 19.\nContributed features and integrations to the first phase of A Tu Servicio using Angular 19, .NET 8, SQL Server, and Azure AD B2C in a Scrum team.\nSupported RFI and RFP processes for evaluating technology vendors.',
+      es: 'Participé en el desarrollo de Gestión de Necesidades TI con Angular, .NET Core, SQL Server y Azure DevOps. Apoyé la implementación de funcionalidades, los despliegues y la capacitación a usuarios.\nDesarrollé componentes frontend y backend para Maestras DSD, con autenticación mediante Azure AD B2C e integración con SQL Server y SAP HANA.\nApoyé la migración de Angular 14 a 19 en Optimización de Toma de Inventario Físico.\nParticipé en la primera fase de A Tu Servicio, desarrollando funcionalidades e integraciones con Angular 19, .NET 8, SQL Server y Azure AD B2C en un equipo Scrum.\nApoyé los procesos de RFI y RFP para evaluar proveedores tecnológicos.',
     },
     skills: {
       en: ['Angular', '.NET Core', 'Microsoft SQL Server', 'Azure DevOps', 'Time Management', 'SQL', 'Scrum'],
@@ -98,8 +98,8 @@ const ExperienceData = [
       es: 'Remoto',
     },
     description: {
-      en: 'Responsibilities and achievements:\nDeveloped an API with Python for text embeddings processing.\nDesigned and developed a remote desktop control application prototype using Node.js and React.js.\nCreated an AI-powered ChatBot prototype capable of handling context through a file manager and answering questions based on that context or the web, using .NET Core, JavaScript, HTML, CSS, and Swagger.',
-      es: 'Responsabilidades y logros:\nDesarrollo de una API con Python para el procesamiento de text embeddings.\nDiseño y desarrollo de un prototipo de aplicación de control de escritorio remoto utilizando Node.js y React.js.\nCreación de un prototipo de ChatBot con inteligencia artificial, capaz de manejar contexto mediante un gestor de archivos y responder preguntas basadas en dicho contexto o en la web, empleando .NET Core, JavaScript, HTML, CSS y Swagger.',
+      en: 'Built a Python API to process text embeddings for semantic representation.\nPrototyped a remote desktop application with Node.js and React.\nBuilt an AI chatbot prototype that used files as context for its answers.\nIntegrated frontend and backend components with React, JavaScript, .NET Core, HTML, and CSS, and used Swagger to document and test APIs.',
+      es: 'Desarrollé una API en Python para procesar embeddings de texto y explorar la representación semántica de información.\nCreé un prototipo de escritorio remoto con Node.js y React.\nImplementé un prototipo de chatbot con IA que usaba archivos como contexto para generar respuestas.\nIntegré componentes frontend y backend con React, JavaScript, .NET Core, HTML y CSS. Usé Swagger para documentar y probar las APIs.',
     },
     skills: {
       en: [
@@ -146,8 +146,8 @@ const ExperienceData = [
       es: 'Presencial',
     },
     description: {
-      en: 'Contributing to the development and maintenance of internal applications using Angular, .NET Core, and Microsoft SQL Server. Collaborating with cross-functional teams to gather requirements, design solutions, and implement new features. Participating in code reviews and ensuring adherence to best practices and coding standards. Assisting in troubleshooting and resolving technical issues to ensure optimal performance and user experience.',
-      es: 'Contribuyendo al desarrollo y mantenimiento de aplicaciones internas utilizando Angular, .NET Core y Microsoft SQL Server. Colaborando con equipos multifuncionales para recopilar requisitos, diseñar soluciones e implementar nuevas funcionalidades. Participando en revisiones de código y asegurando la adherencia a las mejores prácticas y estándares de codificación. Asistiendo en la resolución de problemas técnicos para garantizar un rendimiento óptimo y una excelente experiencia de usuario.',
+      en: 'Develop and maintain internal full-stack applications with Angular, .NET (C#), and SQL Server. Build new features and improve performance in A Tu Servicio, the company’s IT service management platform.\nDesign and optimize SQL queries, stored procedures, and database structures. Build reports and dashboards for operational metrics, case tracking, and service-level agreements (SLAs).\nBuild and consume REST APIs, integrate services and Azure AD B2C authentication and authorization, and support deployments across development, testing, and production.\nWork with business users and technology teams to clarify requirements and resolve incidents. Explore generative AI solutions using agents, RAG, and Azure and AWS services.',
+      es: 'Desarrollo y mantengo aplicaciones internas Full Stack con Angular, .NET (C#) y SQL Server. Implemento funcionalidades y mejoras de rendimiento en A Tu Servicio, la plataforma de gestión de servicios TI.\nDiseño y optimizo consultas, procedimientos almacenados y estructuras de bases de datos. Desarrollo reportes y tableros para seguir indicadores operativos, casos y acuerdos de nivel de servicio (ANS).\nImplemento y consumo APIs REST, integro servicios y mecanismos de autenticación y autorización con Azure AD B2C, y apoyo despliegues en desarrollo, pruebas y producción.\nTrabajo con usuarios del negocio y equipos de tecnología para aclarar requerimientos y resolver incidentes. También exploro soluciones de IA generativa con agentes, RAG y servicios de Azure y AWS.',
     },
     skills: {
       en: ['Angular', '.NET Core', 'Microsoft SQL Server', 'Team Collaboration', 'Code Reviews', 'Troubleshooting '],
@@ -164,6 +164,58 @@ const ExperienceData = [
 ];
 
 const CoursesData = [
+  {
+    title: {
+      es: 'Curso de n8n Self-Hosted para Empresas',
+      en: 'Self-Hosted n8n for Businesses Course',
+    },
+    provider: 'Platzi',
+    image: '/assets/courses/platzi-full.svg',
+    date: {
+      es: 'Oct. 2026',
+      en: 'Oct. 2026',
+    },
+    url: 'https://platzi.com/p/fhquintero/curso/12255-course/diploma/detalle/',
+  },
+  {
+    title: {
+      es: 'Curso de Gestión Efectiva del Tiempo',
+      en: 'Effective Time Management Course',
+    },
+    provider: 'Platzi',
+    image: '/assets/courses/platzi-full.svg',
+    date: {
+      es: 'Sept. 2026',
+      en: 'Sep. 2026',
+    },
+    url: 'https://platzi.com/p/fhquintero/curso/12069-course/diploma/detalle/',
+  },
+  {
+    title: {
+      es: 'Curso de Workflows Profesionales con n8n',
+      en: 'Professional Workflows with n8n Course',
+    },
+    provider: 'Platzi',
+    image: '/assets/courses/platzi-full.svg',
+    date: {
+      es: 'Sept. 2026',
+      en: 'Sep. 2026',
+    },
+    url: 'https://platzi.com/p/fhquintero/curso/12250-course/diploma/detalle/',
+  },
+  {
+    title: {
+      es: 'Curso de Transformación Digital para Empresas',
+      en: 'Digital Transformation for Businesses Course',
+    },
+    provider: 'Platzi',
+    image: '/assets/courses/platzi-full.svg',
+    date: {
+      es: 'Sept. 2026',
+      en: 'Sep. 2026',
+    },
+    url: 'https://platzi.com/p/fhquintero/curso/12991-course/diploma/detalle/',
+  },
   {
     title: {
       es: 'Curso de Unit Testing con C# y .NET',
@@ -218,32 +270,6 @@ const CoursesData = [
   },
   {
     title: {
-      es: 'Curso de Supabase Avanzado',
-      en: 'Advanced Supabase Course',
-    },
-    provider: 'Platzi',
-    image: '/assets/courses/platzi-full.svg',
-    date: {
-      es: 'Ene. 2026',
-      en: 'Jan. 2026',
-    },
-    url: 'https://platzi.com/p/fhquintero/curso/12559-supabase-avanzado/diploma/detalle/',
-  },
-  {
-    title: {
-      es: 'Curso de Supabase',
-      en: 'Supabase Course',
-    },
-    provider: 'Platzi',
-    image: '/assets/courses/platzi-full.svg',
-    date: {
-      es: 'Ene. 2026',
-      en: 'Jan. 2026',
-    },
-    url: 'https://platzi.com/p/fhquintero/curso/12544-supabase/diploma/detalle/',
-  },
-  {
-    title: {
       es: 'Curso de Inglés para Programadores',
       en: 'English for Programmers Course',
     },
@@ -280,19 +306,6 @@ const CoursesData = [
       en: 'Jan. 2026',
     },
     url: 'https://platzi.com/p/fhquintero/curso/11818-github-copilot/diploma/detalle/',
-  },
-  {
-    title: {
-      es: 'Curso Gratis para Crear Agentes de AI con Copilot Studio',
-      en: 'Free Course to Create AI Agents with Copilot Studio',
-    },
-    provider: 'Platzi',
-    image: '/assets/courses/platzi-full.svg',
-    date: {
-      es: 'Dic. 2025',
-      en: 'Dec. 2025',
-    },
-    url: 'https://platzi.com/p/Fredy034/curso/12261-copilot-studio/diploma/detalle/?utm_source',
   },
   {
     title: {

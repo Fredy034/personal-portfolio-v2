@@ -13,8 +13,7 @@ const Curriculum = () => {
   const Education = translateEducation(EducationData, i18n.language);
   const Experience = translateExperience(ExperienceData, i18n.language);
   const Courses = translateCourses(CoursesData, i18n.language);
-  // const visibleCourses = showAllCourses ? Courses : Courses.slice(0, 6);
-  const visibleCourses = Courses;
+  const visibleCourses = showAllCourses ? Courses : Courses.slice(0, 6);
 
   return (
     <article className={`resume${activePage === 'curriculum' ? ' active' : ''}`}>
@@ -171,11 +170,17 @@ const Curriculum = () => {
             </a>
           ))}
         </ol>
-        {/* {Courses.length > 6 && (
-          <button type='button' className='courses-toggle-btn' onClick={() => setShowAllCourses((prev) => !prev)}>
+        {Courses.length > 6 && (
+          <button
+            type='button'
+            className='courses-toggle-btn'
+            aria-expanded={showAllCourses}
+            aria-controls='certification-courses'
+            onClick={() => setShowAllCourses((prev) => !prev)}
+          >
             {showAllCourses ? t('curriculum-show-less') : t('curriculum-show-more')}
           </button>
-        )} */}
+        )}
       </section>
 
       <section className='full-resume'>

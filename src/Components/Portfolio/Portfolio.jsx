@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { usePageContext } from '../PageContext';
+import ContactLinks from '../ContactLinks';
 import './Portfolio.css';
 import { ArchiveData, ProjectsData } from './portfolioData';
 import { translateProjects } from '../../helpers/translate';
@@ -68,14 +69,7 @@ const Portfolio = () => {
           <h3 className='h3'>{t('portfolio-call-title')}</h3>
           <p className='call-text'>{t('portfolio-call-text')}</p>
         </div>
-        <div className='call-social-container'>
-          <a href='https://www.linkedin.com/in/fredy-quintero' className='button-social'>
-            LinkedIn
-          </a>
-          <a href={`mailto:fredy034@hotmail.com?Subject=${t('portfolio-call-subject')}`} className='button-social'>
-            Hotmail
-          </a>
-        </div>
+        <ContactLinks />
       </div>
       <div className='separator'></div>
       <section className='projects'>
@@ -142,7 +136,7 @@ const Portfolio = () => {
                       </a>
                     ) : null}
                     {project.figma !== '' ? (
-                      <a href={project.github} target='_blank' title={t('portfolio-click-title-3')}>
+                      <a href={project.figma} target='_blank' title={t('portfolio-click-title-3')}>
                         <div className='project-item-icon-box'>
                           <i className='fa-brands fa-figma'></i>
                         </div>
@@ -238,7 +232,7 @@ const Portfolio = () => {
                         ) : null}
                         {project.figma !== '' ? (
                           <a
-                            href={project.github}
+                            href={project.figma}
                             target='_blank'
                             className='archive-link'
                             title={t('portfolio-click-title-3')}

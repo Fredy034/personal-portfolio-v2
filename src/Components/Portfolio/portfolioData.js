@@ -13,8 +13,8 @@ const ProjectsData = [
       es: 'Proyecto Personal',
     },
     description: {
-      en: 'Monity is a personal finance application designed to help users manage their finances effectively. The app provides features such as expense tracking, budgeting, and financial goal setting, allowing users to take control of their financial health and make informed decisions about their money.',
-      es: 'Monity es una aplicación de finanzas personales diseñada para ayudar a los usuarios a gestionar sus finanzas de manera efectiva. La aplicación ofrece funciones como seguimiento de gastos, presupuestos y establecimiento de metas financieras, lo que permite a los usuarios tomar el control de su salud financiera y tomar decisiones informadas sobre su dinero.',
+      en: 'Monity is a personal finance web application that helps users track their expenses, manage budgets, and set savings goals in one place.',
+      es: 'Monity es una aplicación web de finanzas personales que permite registrar gastos, gestionar presupuestos y establecer metas de ahorro en un solo lugar.',
     },
     category: [
       'Web Development',
@@ -29,7 +29,7 @@ const ProjectsData = [
   },
   {
     demo: 'https://codejourney.netlify.app/',
-    github: 'https://github.com/Fredy034',
+    github: '',
     figma: '',
     title: {
       en: 'Code Journey App',
