@@ -1,6 +1,6 @@
 const ProjectsData = [
   {
-    demo: 'https://monity.insforge.site/',
+    demo: 'https://monityco.vercel.app/',
     github: 'https://github.com/Fredy034/monity',
     figma: '',
     title: {
