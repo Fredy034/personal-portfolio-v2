@@ -22,11 +22,11 @@ const Skills = () => {
       <p className='skills-text'>{t('skills-text-1')}</p>
       <ul className='skills-list'>
         {Skills.map((skill) => (
-          <li key={skill.id} className='skills-item'>
+          <li key={skill.id} className='card skills-item'>
             <img src={getLogo(skill)} alt='' width='44' height='44' loading='lazy' />
             <div>
               <h3 className='h4 skills-item-title'>{skill.title}</h3>
-              <p className='skills-item-text'>{skill.description}</p>
+              <p className='card-text'>{skill.description}</p>
             </div>
           </li>
         ))}

@@ -17,6 +17,10 @@ const ProjectsData = [
       en: 'A web app for tracking expenses, managing budgets, and setting savings goals in one place.',
       es: 'Una aplicación web para registrar gastos, gestionar presupuestos y definir metas de ahorro en un solo lugar.',
     },
+    role: {
+      en: 'sole developer of the whole project.',
+      es: 'único desarrollador del proyecto completo.',
+    },
     tags: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'InsForge'],
     image: '/images/thumbnails/monity-lp.webp',
   },
@@ -31,7 +35,7 @@ const ProjectsData = [
     },
     date: '2024',
     made: {
-      en: 'University project, team',
+      en: 'University team project',
       es: 'Proyecto universitario en equipo',
     },
     description: {
@@ -40,9 +44,9 @@ const ProjectsData = [
     },
     role: {
       en: 'mostly frontend, along with some backend tasks.',
-      es: 'principalmente frontend, con algunas tareas de backend.',
+      es: 'sobre todo frontend y algo de backend.',
     },
-    tags: ['React Native', 'Expo', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'Cloudinary', 'REST API'],
+    tags: ['React Native', 'Expo', 'Node.js', 'Express', 'MongoDB'],
     image: '/images/thumbnails/code-journey.webp',
   },
   {
@@ -57,7 +61,7 @@ const ProjectsData = [
     },
     date: '2024',
     made: {
-      en: 'University project, team',
+      en: 'University team project',
       es: 'Proyecto universitario en equipo',
     },
     description: {
@@ -88,6 +92,10 @@ const ProjectsData = [
     description: {
       en: 'A website for browsing movies and actors, with data from the TMDb API.',
       es: 'Un sitio web para explorar películas y actores, con datos de la API de TMDb.',
+    },
+    role: {
+      en: 'sole developer of the whole project.',
+      es: 'único desarrollador del proyecto completo.',
     },
     tags: ['HTML', 'CSS', 'JavaScript', 'TMDb API'],
     image: '/images/thumbnails/movieverse_lp.webp',
@@ -135,6 +143,10 @@ const ProjectsData = [
     description: {
       en: 'The first version of this portfolio, designed in Figma and built without a framework.',
       es: 'La primera versión de este portafolio, diseñada en Figma y construida sin framework.',
+    },
+    role: {
+      en: 'sole developer of the whole project.',
+      es: 'único desarrollador del proyecto completo.',
     },
     tags: ['HTML', 'CSS', 'JavaScript', 'Figma'],
     image: '/images/thumbnails/portfolio-v1-lp.webp',

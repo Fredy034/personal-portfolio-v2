@@ -30,26 +30,26 @@
   \*-----------------------------------*/
 
   /* gradient */
-  --light-bg-gradient-onyx: linear-gradient(to bottom right, hsl(240, 1%, 75%) 3%, hsl(0, 0%, 81%) 97%);
-  --light-bg-gradient-jet: linear-gradient(to bottom right, hsla(240, 1%, 88%, 0.251) 0%, hsla(240, 2%, 91%, 0) 100%), hsl(240, 2%, 87%);
+  --light-bg-gradient-onyx: linear-gradient(to bottom right, hsl(40, 22%, 90%) 3%, hsl(40, 18%, 85%) 97%);
+  --light-bg-gradient-jet: hsl(40, 28%, 95%);
   --light-bg-gradient-yellow-1: linear-gradient(to bottom right, hsl(45, 100%, 51%) 0%, hsla(36, 100%, 69%, 0) 50%);
   --light-bg-gradient-yellow-2: linear-gradient(135deg, hsla(45, 100%, 51%, 0.251) 0%, hsla(35, 100%, 68%, 0) 59.86%), hsl(240, 2%, 87%);
-  --light-border-gradient-onyx: linear-gradient(to bottom right, hsl(0, 0%, 75%) 0%, hsla(0, 0%, 75%, 0) 50%);
+  --light-border-gradient-onyx: linear-gradient(to bottom right, hsl(40, 16%, 82%) 0%, hsl(40, 16%, 88%) 100%);
   --light-text-gradient-yellow: linear-gradient(to right, hsl(45, 100%, 42%), hsl(35, 100%, 38%));
   /* solid */
-  --light-jet: hsl(0, 0%, 82%);
-  --light-onyx: hsl(240, 1%, 77%);
-  --light-eerie-black-1: hsl(240, 2%, 83%);
-  --light-eerie-black-2: hsl(240, 2%, 88%);
-  --light-smoky-black: hsl(0, 0%, 97%);
-  --light-white-1: hsl(0, 0%, 0%);
-  --light-white-2: hsl(0, 0%, 2%);
-  --light-orange-yellow-crayola: hsl(45, 100%, 21%);
-  --light-vegas-gold: hsl(45, 80%, 21%);
-  --light-light-gray: hsl(0, 0%, 28%);
-  --light-light-gray-70: hsl(0, 0%, 36%);
+  --light-jet: hsl(40, 16%, 85%);
+  --light-onyx: hsl(40, 20%, 90%);
+  --light-eerie-black-1: hsl(40, 28%, 95%);
+  --light-eerie-black-2: hsl(40, 40%, 98%);
+  --light-smoky-black: hsl(40, 20%, 92%);
+  --light-white-1: hsl(30, 8%, 12%);
+  --light-white-2: hsl(30, 8%, 12%);
+  --light-orange-yellow-crayola: hsl(40, 100%, 25%);
+  --light-vegas-gold: hsl(40, 80%, 25%);
+  --light-light-gray: hsl(30, 6%, 28%);
+  --light-light-gray-70: hsl(30, 5%, 38%);
   --light-bittersweet-shimmer: hsl(0, 43%, 21%);
-  --light-navbar: hsla(240, 1%, 88%, 0.92);
+  --light-navbar: hsla(40, 40%, 98%, 0.94);
 
   /*-----------------------------------*\
   * #TYPOGRAPHY
@@ -158,7 +158,7 @@
   --navbar-color: var(--light-navbar);
 
   /* accent as a background or decoration; use orange-yellow-crayola for text */
-  --accent-fill: linear-gradient(to right, hsl(45, 100%, 50%), hsl(35, 100%, 50%));
+  --accent-fill: linear-gradient(to right, hsl(45, 95%, 60%), hsl(38, 95%, 56%));
   --accent-dot: hsl(45, 100%, 42%);
   --on-accent: hsl(240, 2%, 12%);
 }
@@ -224,6 +224,14 @@ textarea {
   flex-shrink: 0;
   height: 1em;
   max-width: 1.25em;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 html {
   /* keeps focused elements clear of the fixed bottom menu */

@@ -47,6 +47,7 @@
   "resources-design": "Design and UI",
   "resources-data": "Data and diagrams",
   "resources-tools": "Developer tools",
+  "resources-results": "{{total}} resources",
   "resources-empty": "No resources match your search.",
   "contact-title": "Contact",
   "contact-button": "Open in my email app",

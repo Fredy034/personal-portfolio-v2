@@ -15,10 +15,6 @@
   display: flex;
   align-items: flex-start;
   gap: 16px;
-  padding: 18px;
-  border: 1px solid var(--jet);
-  border-radius: 14px;
-  background: var(--bg-gradient-jet);
 }
 .skills-item img {
   width: 44px;
@@ -28,12 +24,6 @@
 }
 .skills-item-title {
   margin-bottom: 4px;
-}
-.skills-item-text {
-  color: var(--light-gray);
-  font-size: 14px;
-  font-weight: var(--fw-300);
-  line-height: 1.6;
 }
 .technologies-title {
   margin-bottom: 15px;

@@ -49,12 +49,10 @@ const Portfolio = () => {
                 {project.made} · {project.date}
               </p>
               <p className='project-description'>{project.description}</p>
-              {project.role && (
-                <p className='project-description'>
-                  <strong>{t('portfolio-role')}:</strong> {project.role}
-                </p>
-              )}
-              <ul className='project-tags'>
+              <p className='project-description'>
+                <strong>{t('portfolio-role')}:</strong> {project.role}
+              </p>
+              <ul className='tags'>
                 {project.tags.map((tag) => (
                   <li key={tag}>{tag}</li>
                 ))}

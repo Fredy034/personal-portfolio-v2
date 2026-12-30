@@ -108,6 +108,55 @@ article.active {
   background: var(--text-gradient-yellow);
   border-radius: 3px;
 }
+.card {
+  padding: 18px;
+  border: 1px solid var(--jet);
+  border-radius: 14px;
+  background: var(--bg-gradient-jet);
+}
+.card-text {
+  color: var(--light-gray);
+  font-size: 14px;
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tags li {
+  padding: 2px 10px;
+  border: 1px solid var(--jet);
+  border-radius: 10px;
+  color: var(--light-gray);
+  font-size: 12px;
+}
+.form-field {
+  margin-bottom: 20px;
+}
+.form-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--white-2);
+  font-size: var(--fs-6);
+}
+.form-input {
+  color: var(--white-2);
+  font-size: 16px;
+  font-weight: var(--fw-400);
+  padding: 12px 16px;
+  border: 1px solid var(--light-gray-70);
+  border-radius: 10px;
+  transition: border-color var(--transition-1);
+}
+textarea.form-input {
+  min-height: 140px;
+  resize: vertical;
+}
+.form-input:user-invalid {
+  border-color: var(--bittersweet-shimmer);
+}
 main {
   margin: 15px 12px;
   margin-bottom: 95px;

@@ -47,6 +47,7 @@
   "resources-design": "Diseño e interfaz",
   "resources-data": "Datos y diagramas",
   "resources-tools": "Herramientas de desarrollo",
+  "resources-results": "{{total}} recursos",
   "resources-empty": "No hay recursos que coincidan con tu búsqueda.",
   "contact-title": "Contacto",
   "contact-button": "Abrir en mi correo",

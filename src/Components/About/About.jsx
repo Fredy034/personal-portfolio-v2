@@ -32,13 +32,13 @@ const About = () => {
         <h3 className='h3 service-title'>{t('about-subtitle-1')}</h3>
         <ul className='service-list'>
           {Work.map((item) => (
-            <li key={item.id} className='service-item'>
+            <li key={item.id} className='card service-item'>
               <div className='icon-box'>
                 <Icon name={item.icon} />
               </div>
               <div className='service-content-box'>
                 <h4 className='h4 service-item-title'>{item.title}</h4>
-                <p className='service-item-text'>{item.text}</p>
+                <p className='card-text'>{item.text}</p>
                 <PageLink page={item.page} className='text-link'>
                   {item.link}
                   <Icon name='arrow' />
