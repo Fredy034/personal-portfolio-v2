@@ -1,5 +1,6 @@
 import './App.css';
 import About from './Components/About/About';
+import Contact from './Components/Contact/Contact';
 import Curriculum from './Components/Curriculum/Curriculum';
 import Navbar from './Components/Navbar/Navbar';
 import Options from './Components/Options/Options';
@@ -24,6 +25,7 @@ function App() {
           <Skills />
           <Porfolio />
           <Resources />
+          <Contact />
         </div>
       </PageProvider>
     </main>

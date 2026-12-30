@@ -1,35 +1,22 @@
-import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { usePageContext } from '../PageContext';
 import './Contact.css';
-import { useTranslation } from 'react-i18next';
+
+const EMAIL = 'fredy034@hotmail.com';
 
 const Contact = () => {
   const { t } = useTranslation();
   const { activePage } = usePageContext();
 
-  const [formData, setFormData] = useState({
-    fullname: '',
-    email: '',
-    message: '',
-  });
-  const [isFormValid, setIsFormValid] = useState(false);
-
-  useEffect(() => {
-    const form = document.querySelector('.form');
-    setIsFormValid(form.checkValidity());
-  }, [formData]);
-
-  const handleInputChange = (event) => {
-    const { name, value } = event.target;
-    setFormData({
-      ...formData,
-      [name]: value,
-    });
+  // There is no server: this opens the visitor's email app with the message filled in.
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const subject = encodeURIComponent(`${t('contact-email-subject')} ${data.get('fullname')}`);
+    // Email links need CRLF line breaks.
+    const body = encodeURIComponent(data.get('message').replace(/\r?\n/g, '\r\n'));
+    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
   };
-
-  useEffect(() => {
-    // console.log(formData)
-  }, [formData]);
 
   return (
     <article className={`contact${activePage === 'contact' ? ' active' : ''}`}>
@@ -40,6 +27,7 @@ const Contact = () => {
         <figure>
           <iframe
             src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31733.23369403913!2d-75.63475317336793!3d6.177022870681071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e46822e075e9cd5%3A0x6dd21cc8445c3d42!2sItag%C3%BCi%2C%20Antioquia!5e0!3m2!1ses-419!2sco!4v1718552637402!5m2!1ses-419!2sco'
+            title={t('contact-map-title')}
             width='400'
             height='300'
             loading='lazy'
@@ -49,41 +37,32 @@ const Contact = () => {
       </section>
       <section className='contact-form'>
         <h3 className='h3 form-title'>{t('contact-subtitle-1')}</h3>
-        <form action='#' className='form'>
+        <form onSubmit={handleSubmit}>
           <div className='input-wrapper'>
             <input
               type='text'
               name='fullname'
               placeholder={t('contact-placeholder-1')}
+              aria-label={t('contact-placeholder-1')}
               className='form-input'
-              value={formData.fullname}
-              onChange={handleInputChange}
               autoComplete='name'
-              required
-            />
-            <input
-              type='email'
-              name='email'
-              placeholder={t('contact-placeholder-2')}
-              className='form-input'
-              value={formData.email}
-              onChange={handleInputChange}
-              autoComplete='email'
               required
             />
           </div>
           <textarea
             name='message'
             className='form-input'
-            placeholder={t('contact-placeholder-3')}
-            value={formData.message}
-            onChange={handleInputChange}
+            placeholder={t('contact-placeholder-2')}
+            aria-label={t('contact-placeholder-2')}
             required
           ></textarea>
-          <button className='form-btn' type='submit' disabled={!isFormValid}>
+          <button className='form-btn' type='submit'>
             <i className='fa-regular fa-paper-plane'></i>
             <span>{t('contact-button')}</span>
           </button>
+          <p className='form-note'>
+            {t('contact-note')} <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+          </p>
         </form>
       </section>
     </article>
