@@ -12,8 +12,7 @@ const Navbar = () => {
     { id: 'skills', label: t('navbar-option-3') },
     { id: 'portfolio', label: t('navbar-option-4') },
     { id: 'resources', label: t('navbar-option-5') },
-    // { id: 'blog', label: t('navbar-option-6') },
-    // { id: 'contact', label: t('navbar-option-7') },
+    { id: 'contact', label: t('navbar-option-6') },
   ];
 
   const handleNavLinkClick = (page) => {

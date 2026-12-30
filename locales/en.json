@@ -4,8 +4,7 @@
   "navbar-option-3": "Skills",
   "navbar-option-4": "Portfolio",
   "navbar-option-5": "Resources",
-  "navbar-option-6": "Blog",
-  "navbar-option-7": "Contact",
+  "navbar-option-6": "Contact",
 
   "options-language-1": "English",
   "options-language-2": "Spanish",
@@ -21,8 +20,6 @@
   "about-text-1": "I’m Fredy, a computer engineer and full-stack developer. My favorite part of web development is taking an idea far enough that someone can actually use it. I enjoy getting the details of the interface right, figuring out what happens behind it, and learning something new along the way. Frontend is where I feel most at home, and I’m also curious about what happens on the server.",
   "about-text-2": "I work as a systems analyst at Postobón, where I help other teams build and maintain the applications they use every day. I like hearing how people work before deciding what to build. I also enjoy working with people who see the same problem from a different angle and paying attention to the details that make an application easier to use. If you have an idea or want to talk about working together, get in touch.",
   "about-subtitle-1": "What I'm doing",
-  "about-subtitle-2": "Testimonials",
-  "about-subtitle-3": "Clients",
 
   "skills-title": "Skills",
   "skills-text-1": "Frontend is my favorite part, but I like following a feature all the way from what someone sees on screen to how their data gets saved. At work I usually reach for Angular, .NET, and SQL Server. I also use React and Next.js for personal projects.",
@@ -72,7 +69,9 @@
   "contact-title": "Contact",
   "contact-subtitle-1": "Contact Form",
   "contact-placeholder-1": "Full name",
-  "contact-placeholder-2": "Email address",
-  "contact-placeholder-3": "Your message",
-  "contact-button": "Send Message"
+  "contact-placeholder-2": "Your message",
+  "contact-button": "Send Message",
+  "contact-email-subject": "Message from",
+  "contact-note": "This opens your email app with the message ready to send. You can also write to me at",
+  "contact-map-title": "Map of Itagüí, Antioquia, Colombia"
 }
