@@ -69,11 +69,15 @@
 @media (min-width: 1024px) {
   .navbar {
     position: static;
+    height: var(--bar-height);
+    background: var(--eerie-black-2);
     border-radius: 20px;
     box-shadow: var(--shadow-1);
     margin-bottom: 25px;
   }
   .navbar-list {
+    height: 100%;
+    align-items: center;
     gap: 24px;
   }
   .navbar-link {

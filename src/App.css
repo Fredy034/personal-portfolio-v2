@@ -113,10 +113,6 @@ main {
   margin-bottom: 95px;
   min-width: 259px;
 }
-.aside-container {
-  overflow: hidden;
-  transition: var(--transition-2);
-}
 
 /* responsive larger than 580px screen */
 @media (min-width: 580px) {
@@ -183,11 +179,10 @@ main {
   .sidebar,
   .options,
   article {
-    width: auto;
+    width: 100%;
   }
   article {
     flex: 1;
-    width: 100%;
   }
 
   /* #MAIN */

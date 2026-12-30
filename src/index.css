@@ -91,6 +91,9 @@
   * #TRANSITION
   \*-----------------------------------*/
 
+  /* height shared by the menu and the preferences bar on desktop */
+  --bar-height: 66px;
+
   /* transition */
   --transition-1: 0.25s ease;
   --transition-2: 0.5s ease-in-out;
@@ -158,6 +161,17 @@
   --accent-fill: linear-gradient(to right, hsl(45, 100%, 50%), hsl(35, 100%, 50%));
   --accent-dot: hsl(45, 100%, 42%);
   --on-accent: hsl(240, 2%, 12%);
+}
+
+/* The dark theme shadows look like stains on light surfaces. More specific than
+   :root, so the desktop shadow sizes below do not replace these. */
+:root[data-theme='light'] {
+  --shadow-soft: 0 1px 2px hsla(0, 0%, 0%, 0.05), 0 4px 14px hsla(0, 0%, 0%, 0.06);
+  --shadow-1: var(--shadow-soft);
+  --shadow-2: var(--shadow-soft);
+  --shadow-3: var(--shadow-soft);
+  --shadow-4: var(--shadow-soft);
+  --shadow-5: var(--shadow-soft);
 }
 
 /*-----------------------------------*\
