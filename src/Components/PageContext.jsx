@@ -2,30 +2,46 @@ import PropTypes from 'prop-types';
 import { useEffect, useState } from 'react';
 import { PageContext } from './usePageContext';
 
+// Sections that can be opened by address. Keep in sync with the Navbar options.
+const PAGES = ['about', 'curriculum', 'skills', 'portfolio', 'resources'];
+const DEFAULT_PAGE = 'about';
+
+const getPathForPage = (page) => `/portfolio/${page}`;
+
 const getPageFromUrl = () => {
-  const path = window.location.pathname;
-  const segments = path.split('/').filter(Boolean);
+  const [base, section] = window.location.pathname.split('/').filter(Boolean);
+  const page = section?.toLowerCase();
 
-  if (segments.length > 1 && segments[0] === 'portfolio') {
-    return segments[1];
-  }
-
-  if (segments.length === 1 && segments[0] === 'portfolio') {
-    return 'about';
-  }
-
-  return 'about';
+  return base === 'portfolio' && PAGES.includes(page) ? page : DEFAULT_PAGE;
 };
 
 export const PageProvider = ({ children }) => {
-  const [activePage, setActivePage] = useState(getPageFromUrl());
+  const [activePage, setPage] = useState(getPageFromUrl);
 
   useEffect(() => {
-    const newPath = `/portfolio/${activePage}`;
-    if (window.location.pathname !== newPath) {
-      window.history.replaceState({}, '', newPath);
+    const syncPageWithUrl = () => {
+      const page = getPageFromUrl();
+      const path = getPathForPage(page);
+
+      // Correct unknown addresses in place, so Back does not return to them.
+      if (window.location.pathname !== path) {
+        window.history.replaceState({}, '', path);
+      }
+      setPage(page);
+    };
+
+    syncPageWithUrl();
+    window.addEventListener('popstate', syncPageWithUrl);
+    return () => window.removeEventListener('popstate', syncPageWithUrl);
+  }, []);
+
+  const setActivePage = (page) => {
+    const path = getPathForPage(page);
+    if (window.location.pathname !== path) {
+      window.history.pushState({}, '', path);
     }
-  }, [activePage]);
+    setPage(page);
+  };
 
   return <PageContext.Provider value={{ activePage, setActivePage }}>{children}</PageContext.Provider>;
 };
