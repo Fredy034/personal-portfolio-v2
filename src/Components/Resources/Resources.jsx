@@ -1,8 +1,14 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import ArticleTitle from '../ArticleTitle';
+import '../ContactLinks.css';
+import FilterGroup from '../FilterGroup';
+import Icon from '../Icon';
 import { usePageContext } from '../usePageContext';
 import './Resources.css';
 import { resourceCategories, resourcesData } from './resourcesData';
+
+const CATEGORY_ICONS = { frontend: 'code', design: 'palette', data: 'database', tools: 'wrench' };
 
 const normalize = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
@@ -25,45 +31,80 @@ const Resources = () => {
     return (category === 'all' || resource.category === category) && terms.every((term) => searchable.includes(term));
   });
 
+  const clearFilters = () => {
+    setQuery('');
+    setCategory('all');
+    document.getElementById('resource-search').focus();
+  };
+
   return (
     <article className={`resources${activePage === 'resources' ? ' active' : ''}`}>
       <header>
-        <h2 className='h2 article-title'>{t('resources-title')}</h2>
+        <ArticleTitle>{t('resources-title')}</ArticleTitle>
       </header>
-      <p className='about-text'>{t('resources-text-1')}</p>
+      <p className='resource-text'>{t('resources-text-1')}</p>
       <div className='resource-controls'>
-        <label htmlFor='resource-search'>{t('resources-search')}</label>
-        <input id='resource-search' type='search' value={query} onChange={(event) => setQuery(event.target.value)} />
-        <div className='resource-filters'>
-          {['all', ...resourceCategories].map((filter) => (
-            <button key={filter} type='button' aria-pressed={category === filter} onClick={() => setCategory(filter)}>
-              {t('resources-' + filter)}
-            </button>
-          ))}
+        <div className='form-field'>
+          <label htmlFor='resource-search'>{t('resources-search')}</label>
+          <input
+            id='resource-search'
+            type='search'
+            className='form-input'
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+          />
         </div>
+        <FilterGroup
+          label={t('resources-filter-label')}
+          options={['all', ...resourceCategories].map((id) => ({ id, label: t('resources-' + id) }))}
+          value={category}
+          onChange={setCategory}
+        />
       </div>
-      <div aria-live='polite'>
-        {visibleResources.length === 0 ? (
-          <p className='about-text'>{t('resources-empty')}</p>
-        ) : (
-          <ul className='resource-grid'>
-            {visibleResources.map((resource) => (
-              <li key={resource.url} className='resource-card'>
-                <h3 className='h4'>
-                  <a href={resource.url} target='_blank' rel='noopener noreferrer'>
-                    {resource.name}
-                    <i className='fa-solid fa-arrow-up-right-from-square' aria-hidden='true'></i>
-                  </a>
-                </h3>
-                <p>{resource.description[language]}</p>
-                <ul className='resource-tags'>
-                  {resource.tags.map((tag) => <li key={tag}>{tag}</li>)}
-                </ul>
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
+      <p className='visually-hidden' role='status'>
+        {t('resources-results', { total: visibleResources.length })}
+      </p>
+      {visibleResources.length === 0 && (
+        <div className='resource-empty'>
+          <p>{t('resources-empty')}</p>
+          <button type='button' className='button' onClick={clearFilters}>
+            {t('resources-reset')}
+          </button>
+        </div>
+      )}
+      {resourceCategories.map((id) => {
+        const resources = visibleResources.filter((resource) => resource.category === id);
+        if (resources.length === 0) return null;
+
+        return (
+          <section key={id} className='resource-section'>
+            <div className='title-wrapper'>
+              <div className='icon-box'>
+                <Icon name={CATEGORY_ICONS[id]} />
+              </div>
+              <h3 className='h3'>{t('resources-' + id)}</h3>
+            </div>
+            <ul className='resource-grid'>
+              {resources.map((resource) => (
+                <li key={resource.url} className='card resource-card'>
+                  <h4 className='h4'>
+                    <a href={resource.url} target='_blank' rel='noopener noreferrer'>
+                      {resource.name}
+                      <Icon name='external' />
+                    </a>
+                  </h4>
+                  <p className='card-text'>{resource.description[language]}</p>
+                  <ul className='tags'>
+                    {resource.tags.map((tag) => (
+                      <li key={tag}>{tag}</li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
     </article>
   );
 };

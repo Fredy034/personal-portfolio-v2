@@ -23,35 +23,33 @@
   --dark-light-gray: hsl(0, 0%, 84%);
   --dark-light-gray-70: hsla(0, 0%, 84%, 0.7);
   --dark-bittersweet-shimmer: hsl(0, 43%, 51%);
-  --dark-navbar: hsla(240, 1%, 17%, 0.75);
-  --dark-green: rgb(163 230 53);
+  --dark-navbar: hsla(240, 1%, 17%, 0.92);
 
   /*-----------------------------------*\
   * #COLORS LIGHT THEME
   \*-----------------------------------*/
 
   /* gradient */
-  --light-bg-gradient-onyx: linear-gradient(to bottom right, hsl(240, 1%, 75%) 3%, hsl(0, 0%, 81%) 97%);
-  --light-bg-gradient-jet: linear-gradient(to bottom right, hsla(240, 1%, 88%, 0.251) 0%, hsla(240, 2%, 91%, 0) 100%), hsl(240, 2%, 87%);
+  --light-bg-gradient-onyx: linear-gradient(to bottom right, hsl(40, 22%, 90%) 3%, hsl(40, 18%, 85%) 97%);
+  --light-bg-gradient-jet: hsl(40, 28%, 95%);
   --light-bg-gradient-yellow-1: linear-gradient(to bottom right, hsl(45, 100%, 51%) 0%, hsla(36, 100%, 69%, 0) 50%);
   --light-bg-gradient-yellow-2: linear-gradient(135deg, hsla(45, 100%, 51%, 0.251) 0%, hsla(35, 100%, 68%, 0) 59.86%), hsl(240, 2%, 87%);
-  --light-border-gradient-onyx: linear-gradient(to bottom right, hsl(0, 0%, 75%) 0%, hsla(0, 0%, 75%, 0) 50%);
+  --light-border-gradient-onyx: linear-gradient(to bottom right, hsl(40, 16%, 82%) 0%, hsl(40, 16%, 88%) 100%);
   --light-text-gradient-yellow: linear-gradient(to right, hsl(45, 100%, 42%), hsl(35, 100%, 38%));
   /* solid */
-  --light-jet: hsl(0, 0%, 82%);
-  --light-onyx: hsl(240, 1%, 77%);
-  --light-eerie-black-1: hsl(240, 2%, 83%);
-  --light-eerie-black-2: hsl(240, 2%, 88%);
-  --light-smoky-black: hsl(0, 0%, 97%);
-  --light-white-1: hsl(0, 0%, 0%);
-  --light-white-2: hsl(0, 0%, 2%);
-  --light-orange-yellow-crayola: hsl(45, 100%, 42%);
-  --light-vegas-gold: hsl(45, 54%, 58%);
-  --light-light-gray: hsl(0, 0%, 44%);
-  --light-light-gray-70: hsla(0, 0%, 44%, 0.7);
+  --light-jet: hsl(40, 16%, 85%);
+  --light-onyx: hsl(40, 20%, 90%);
+  --light-eerie-black-1: hsl(40, 28%, 95%);
+  --light-eerie-black-2: hsl(40, 40%, 98%);
+  --light-smoky-black: hsl(40, 20%, 92%);
+  --light-white-1: hsl(30, 8%, 12%);
+  --light-white-2: hsl(30, 8%, 12%);
+  --light-orange-yellow-crayola: hsl(40, 100%, 25%);
+  --light-vegas-gold: hsl(40, 80%, 25%);
+  --light-light-gray: hsl(30, 6%, 28%);
+  --light-light-gray-70: hsl(30, 5%, 38%);
   --light-bittersweet-shimmer: hsl(0, 43%, 21%);
-  --light-navbar: hsla(240, 1%, 85%, 0.75);
-  --light-green: rgb(94, 135, 28);
+  --light-navbar: hsla(40, 40%, 98%, 0.94);
 
   /*-----------------------------------*\
   * #TYPOGRAPHY
@@ -67,7 +65,7 @@
   --fs-5: 15px;
   --fs-6: 14px;
   --fs-7: 13px;
-  --fs-8: 11px;
+  --fs-8: 12px;
   /* font-weight */
   --fw-300: 300;
   --fw-400: 400;
@@ -92,6 +90,9 @@
   /*-----------------------------------*\
   * #TRANSITION
   \*-----------------------------------*/
+
+  /* height shared by the menu and the preferences bar on desktop */
+  --bar-height: 66px;
 
   /* transition */
   --transition-1: 0.25s ease;
@@ -123,7 +124,11 @@
   --light-gray-70: var(--dark-light-gray-70);
   --bittersweet-shimmer: var(--dark-bittersweet-shimmer);
   --navbar-color: var(--dark-navbar);
-  --green: var(--dark-green);
+
+  /* accent as a background or decoration; use orange-yellow-crayola for text */
+  --accent-fill: var(--dark-text-gradient-yellow);
+  --accent-dot: hsl(45, 100%, 72%);
+  --on-accent: hsl(240, 2%, 12%);
 }
 
 [data-theme='light'] {
@@ -151,7 +156,22 @@
   --light-gray-70: var(--light-light-gray-70);
   --bittersweet-shimmer: var(--light-bittersweet-shimmer);
   --navbar-color: var(--light-navbar);
-  --green: var(--light-green);
+
+  /* accent as a background or decoration; use orange-yellow-crayola for text */
+  --accent-fill: linear-gradient(to right, hsl(45, 95%, 60%), hsl(38, 95%, 56%));
+  --accent-dot: hsl(45, 100%, 42%);
+  --on-accent: hsl(240, 2%, 12%);
+}
+
+/* The dark theme shadows look like stains on light surfaces. More specific than
+   :root, so the desktop shadow sizes below do not replace these. */
+:root[data-theme='light'] {
+  --shadow-soft: 0 1px 2px hsla(0, 0%, 0%, 0.05), 0 4px 14px hsla(0, 0%, 0%, 0.06);
+  --shadow-1: var(--shadow-soft);
+  --shadow-2: var(--shadow-soft);
+  --shadow-3: var(--shadow-soft);
+  --shadow-4: var(--shadow-soft);
+  --shadow-5: var(--shadow-soft);
 }
 
 /*-----------------------------------*\
@@ -171,7 +191,6 @@ li {
   list-style: none;
 }
 img,
-ion-icon,
 a,
 button,
 time,
@@ -196,10 +215,27 @@ textarea {
   background: var(--orange-yellow-crayola);
   color: var(--smoky-black);
 }
-:focus {
-  outline-color: var(--orange-yellow-crayola);
+:focus-visible {
+  outline: 2px solid var(--orange-yellow-crayola);
+  outline-offset: 3px;
+}
+.icon {
+  display: block;
+  flex-shrink: 0;
+  height: 1em;
+  max-width: 1.25em;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 html {
+  /* keeps focused elements clear of the fixed bottom menu */
+  scroll-padding-bottom: 90px;
   font-family: var(--ff-poppins);
 }
 body {
@@ -249,5 +285,16 @@ body {
   }
   body::-webkit-scrollbar-button {
     height: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

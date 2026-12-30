@@ -1,36 +1,22 @@
 import { useTranslation } from 'react-i18next';
-import { usePageContext } from '../usePageContext';
+import Icon from '../Icon';
+import PageLink from '../PageLink';
+import { PAGES } from '../pages';
 import './Navbar.css';
 
 const Navbar = () => {
   const { t } = useTranslation();
-  const { activePage, setActivePage } = usePageContext();
-
-  const Pages = [
-    { id: 'about', label: t('navbar-option-1') },
-    { id: 'curriculum', label: t('navbar-option-2') },
-    { id: 'skills', label: t('navbar-option-3') },
-    { id: 'portfolio', label: t('navbar-option-4') },
-    { id: 'resources', label: t('navbar-option-5') },
-    { id: 'contact', label: t('navbar-option-6') },
-  ];
-
-  const handleNavLinkClick = (page) => {
-    setActivePage(page);
-    window.scrollTo(0, 0);
-  };
 
   return (
-    <nav className='navbar'>
+    <nav className='navbar' aria-label={t('navbar-label')}>
       <ul className='navbar-list'>
-        {Pages.map((page) => (
+        {PAGES.map((page) => (
           <li key={page.id} className='navbar-item'>
-            <button
-              className={`navbar-link ${activePage === page.id.toLowerCase() ? 'active' : ''}`}
-              onClick={() => handleNavLinkClick(page.id.toLowerCase())}
-            >
-              {page.label}
-            </button>
+            <PageLink page={page.id} className='navbar-link'>
+              <Icon name={page.icon} />
+              <span className='navbar-short'>{t(page.shortLabel)}</span>
+              <span className='navbar-full'>{t(page.label)}</span>
+            </PageLink>
           </li>
         ))}
       </ul>

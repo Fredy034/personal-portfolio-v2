@@ -2,7 +2,7 @@ const EducationData = [
   {
     id: 1,
     title: {
-      en: 'Degree on Computer Engineering',
+      en: 'Degree in Computer Engineering',
       es: 'Profesional en Ingeniería Informática',
     },
     school: 'Institución Universitaria de Envigado (IUE)',
@@ -150,7 +150,7 @@ const ExperienceData = [
       es: 'Desarrollo y mantengo aplicaciones internas Full Stack con Angular, .NET (C#) y SQL Server. Implemento funcionalidades y mejoras de rendimiento en A Tu Servicio, la plataforma de gestión de servicios TI.\nDiseño y optimizo consultas, procedimientos almacenados y estructuras de bases de datos. Desarrollo reportes y tableros para seguir indicadores operativos, casos y acuerdos de nivel de servicio (ANS).\nImplemento y consumo APIs REST, integro servicios y mecanismos de autenticación y autorización con Azure AD B2C, y apoyo despliegues en desarrollo, pruebas y producción.\nTrabajo con usuarios del negocio y equipos de tecnología para aclarar requerimientos y resolver incidentes. También exploro soluciones de IA generativa con agentes, RAG y servicios de Azure y AWS.',
     },
     skills: {
-      en: ['Angular', '.NET Core', 'Microsoft SQL Server', 'Team Collaboration', 'Code Reviews', 'Troubleshooting '],
+      en: ['Angular', '.NET Core', 'Microsoft SQL Server', 'Team Collaboration', 'Code Reviews', 'Troubleshooting'],
       es: [
         'Angular',
         '.NET Core',
@@ -228,6 +228,7 @@ const CoursesData = [
       en: 'Mar. 2026',
     },
     url: 'https://platzi.com/p/fhquintero/curso/7995-unit-testing-csharp/diploma/detalle/',
+    featured: true,
   },
   {
     title: {
@@ -241,6 +242,7 @@ const CoursesData = [
       en: 'Feb. 2026',
     },
     url: 'https://platzi.com/p/fhquintero/curso/4761-solid-csharp-net/diploma/detalle/',
+    featured: true,
   },
   {
     title: {
@@ -267,6 +269,7 @@ const CoursesData = [
       en: 'Feb. 2026',
     },
     url: 'https://platzi.com/p/fhquintero/curso/9342-owasp-top-10/diploma/detalle/',
+    featured: true,
   },
   {
     title: {
@@ -319,6 +322,7 @@ const CoursesData = [
       en: 'Jul. 2025',
     },
     url: 'https://www.udemy.com/certificate/UC-1b5ff103-997c-454d-b868-0e14d8c4a664/',
+    featured: true,
   },
   {
     title: {

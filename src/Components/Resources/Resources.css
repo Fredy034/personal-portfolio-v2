@@ -1,80 +1,61 @@
+.resource-text {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
 .resource-controls {
-  display: grid;
-  gap: 10px;
-  margin-bottom: 24px;
-  color: var(--light-gray);
+  margin-bottom: 30px;
 }
-
-#resource-search {
-  width: 100%;
-  padding: 11px 14px;
-  border: 1px solid var(--jet);
-  border-radius: 10px;
-  background: var(--eerie-black-2);
-  color: var(--white-2);
-  font: inherit;
+.resource-controls .form-field {
+  margin-bottom: 12px;
 }
-
-.resource-filters,
-.resource-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.resource-section {
+  margin-bottom: 35px;
 }
-
-.resource-filters button,
-.resource-tags li {
-  padding: 4px 10px;
-  border: 1px solid var(--jet);
-  border-radius: 8px;
-  color: var(--light-gray);
-  font-size: var(--fs-7);
+.resource-section .title-wrapper {
+  margin-bottom: 20px;
 }
-
-.resource-filters button[aria-pressed='true'] {
-  border-color: var(--orange-yellow-crayola);
-  color: var(--orange-yellow-crayola);
-}
-
-.resources :is(button, input, a):focus-visible {
-  outline: 2px solid var(--orange-yellow-crayola);
-  outline-offset: 3px;
-}
-
 .resource-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
-  gap: 14px;
+  grid-template-columns: 1fr;
+  gap: 16px;
 }
-
 .resource-card {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 16px;
-  border: 1px solid var(--jet);
-  border-radius: 12px;
-  background: var(--eerie-black-2);
-  color: var(--light-gray);
-  font-size: var(--fs-6);
+  gap: 8px;
 }
-
 .resource-card a {
   display: flex;
-  align-items: baseline;
-  gap: 8px;
+  align-items: center;
+  gap: 10px;
   color: var(--white-2);
 }
-
-.resource-card a:hover,
-.resource-card a i {
+.resource-card a .icon {
   color: var(--orange-yellow-crayola);
-}
-
-.resource-card a i {
   font-size: 0.75em;
 }
-
-.resource-tags {
+.resource-card a:hover {
+  color: var(--orange-yellow-crayola);
+}
+.resource-card .tags {
   margin-top: auto;
+  padding-top: 4px;
+}
+.resource-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  color: var(--light-gray);
+}
+
+/* responsive larger than 768px screen */
+@media (min-width: 768px) {
+  .resource-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
 }

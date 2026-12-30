@@ -4,15 +4,10 @@ import en from '../locales/en.json';
 import es from '../locales/es.json';
 
 const getLanguage = () => {
-  if (localStorage.getItem('lang')) {
-    if (localStorage.getItem('lang') === 'spanish') {
-      return 'es';
-    } else {
-      return 'en';
-    }
-  } else {
-    return 'en';
-  }
+  const saved = localStorage.getItem('lang');
+
+  if (saved) return saved === 'spanish' ? 'es' : 'en';
+  return navigator.language?.toLowerCase().startsWith('es') ? 'es' : 'en';
 };
 
 export const languageResources = {
@@ -20,10 +15,16 @@ export const languageResources = {
   es: { translation: es },
 };
 
+const setDocumentLanguage = (language) => {
+  document.documentElement.lang = language;
+};
+
+i18next.on('languageChanged', setDocumentLanguage);
+
 i18next.use(initReactI18next).init({
   compatibilityJSON: 'v3',
   lng: getLanguage(),
-  fallbackLng: getLanguage(),
+  fallbackLng: 'en',
   resources: languageResources,
   interpolation: {
     escapeValue: false,

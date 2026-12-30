@@ -13,9 +13,10 @@ This repository contains the source code for my personal portfolio website, show
 
 - [React](https://reactjs.org/)
 - [Vite](https://vitejs.dev/)
-- [React Router](https://reactrouter.com/) (Implicitly used for navigation if applicable, confirm if needed)
+- Browser History API for navigation between sections, without a router library
 - [react-i18next](https://react.i18next.com/) for internationalization
 - CSS for styling
+- Icons from [Font Awesome Free](https://fontawesome.com/license/free) (CC BY 4.0), stored in `src/Components/iconPaths.js`
 
 ## Getting Started
 
