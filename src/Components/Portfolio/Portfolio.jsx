@@ -57,6 +57,15 @@ const Portfolio = () => {
     setLastClicked(event.currentTarget);
   };
 
+  const handleCardClick = (event, demo) => {
+    // The icon links open their own page, so the card must not open the demo as well.
+    if (!demo || event.target.closest('a')) return;
+
+    if (window.innerWidth <= 768) {
+      window.open(demo);
+    }
+  };
+
   const filteredProjects = filterFunc(selectedValue);
 
   return (
@@ -113,11 +122,7 @@ const Portfolio = () => {
             <li key={index} className={`project-item ${project.active ? 'active' : ''}`}>
               <div
                 className='project-item-container'
-                onClick={() => {
-                  if (window.innerWidth <= 768) {
-                    window.open(project.demo);
-                  }
-                }}
+                onClick={(event) => handleCardClick(event, project.demo)}
               >
                 <figure className='project-img'>
                   <div className='project-item-icon-container'>
