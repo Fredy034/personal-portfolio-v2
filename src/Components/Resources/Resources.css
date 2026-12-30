@@ -1,3 +1,18 @@
+.resource-text {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.resource-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  color: var(--light-gray);
+}
+
 .resource-controls {
   display: grid;
   gap: 10px;
@@ -8,37 +23,25 @@
 #resource-search {
   width: 100%;
   padding: 11px 14px;
-  border: 1px solid var(--jet);
+  border: 1px solid var(--light-gray-70);
   border-radius: 10px;
   background: var(--eerie-black-2);
   color: var(--white-2);
   font: inherit;
 }
 
-.resource-filters,
 .resource-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-.resource-filters button,
 .resource-tags li {
   padding: 4px 10px;
   border: 1px solid var(--jet);
   border-radius: 8px;
   color: var(--light-gray);
   font-size: var(--fs-7);
-}
-
-.resource-filters button[aria-pressed='true'] {
-  border-color: var(--orange-yellow-crayola);
-  color: var(--orange-yellow-crayola);
-}
-
-.resources :is(button, input, a):focus-visible {
-  outline: 2px solid var(--orange-yellow-crayola);
-  outline-offset: 3px;
 }
 
 .resource-grid {
@@ -67,11 +70,11 @@
 }
 
 .resource-card a:hover,
-.resource-card a i {
+.resource-card a .icon {
   color: var(--orange-yellow-crayola);
 }
 
-.resource-card a i {
+.resource-card a .icon {
   font-size: 0.75em;
 }
 

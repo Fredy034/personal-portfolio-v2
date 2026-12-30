@@ -1,68 +1,47 @@
 const ContactData = [
   {
     id: 1,
-    icon: 'fa-regular fa-envelope',
+    icon: 'email',
     title: {
       en: 'Email',
       es: 'Correo',
     },
     link: 'mailto:fredy034@hotmail.com',
+    linkText: 'fredy034@hotmail.com',
+  },
+  {
+    id: 2,
+    icon: 'language',
+    title: {
+      en: 'Languages',
+      es: 'Idiomas',
+    },
     linkText: {
-      en: 'fredy034@hotmail.com',
-      es: 'fredy034@hotmail.com',
+      en: 'Spanish and English (C1)',
+      es: 'Español e inglés (C1)',
     },
   },
-  // {
-  //   id: 2,
-  //   icon: 'fa-solid fa-mobile-screen',
-  //   title: 'Phone',
-  //   link: 'tel:+573014588146',
-  //   linkText: '+57 301 458 8146',
-  // },
   {
     id: 3,
-    icon: 'fa-regular fa-calendar',
-    title: {
-      en: 'Birthdate',
-      es: 'Fecha de Nacimiento',
-    },
-    dateTime: '2003-08-16',
-    linkText: {
-      en: 'August 16, 2003',
-      es: '16 de Agosto, 2003',
-    },
-    isTime: true,
-  },
-  {
-    id: 4,
-    icon: 'fa-regular fa-map',
+    icon: 'map',
     title: {
       en: 'Location',
       es: 'Ubicación',
     },
-    linkText: {
-      en: 'Itagüí, Antioquia, Colombia',
-      es: 'Itagüí, Antioquia, Colombia',
-    },
-    isAddress: true,
+    linkText: 'Itagüí, Antioquia, Colombia',
   },
 ];
 
 const SocialData = [
-  // {
-  //   id: 1,
-  //   icon: 'fa-brands fa-instagram',
-  //   link: 'https://www.instagram.com/fredy_0816/',
-  // },
   {
-    id: 2,
-    icon: 'fa-brands fa-linkedin',
+    id: 1,
+    icon: 'linkedin',
     alt: 'LinkedIn',
     link: 'https://www.linkedin.com/in/fredy-quintero',
   },
   {
-    id: 3,
-    icon: 'fa-brands fa-github',
+    id: 2,
+    icon: 'github',
     alt: 'GitHub',
     link: 'https://github.com/Fredy034',
   },

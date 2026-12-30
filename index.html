@@ -2,14 +2,34 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Fredy Quintero | Full Stack Developer</title>
     <meta
       name="description"
-      content="Fredy Quintero's personal portfolio. Here you can find all the information you need about me and my work."
+      content="Full stack developer in Colombia working with Angular, .NET, SQL Server, and React. See projects, experience, and contact details."
     />
 
-    <title>Fredy Quintero | Personal Portfolio</title>
+    <!-- link preview when the site is shared -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Fredy Quintero" />
+    <meta property="og:title" content="Fredy Quintero | Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full stack developer in Colombia working with Angular, .NET, SQL Server, and React."
+    />
+    <meta property="og:url" content="https://fredyquintero.netlify.app/" />
+    <meta property="og:image" content="https://fredyquintero.netlify.app/images/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Fredy Quintero, Full Stack Developer" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Set the theme before the first paint, so dark mode does not flash white. -->
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
 
     <!-- favicon link -->
     <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
@@ -23,12 +43,5 @@
     <div id="root"></div>
 
     <script type="module" src="/src/main.jsx"></script>
-
-    <!-- font awesome link -->
-    <script src="https://kit.fontawesome.com/3fbe9d9b03.js" crossorigin="anonymous"></script>
-
-    <!-- ionicon link -->
-    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
   </body>
 </html>

@@ -8,27 +8,38 @@
   border: 1px solid var(--jet);
   border-radius: 12px 12px 0 0;
   box-shadow: var(--shadow-2);
+  padding-bottom: env(safe-area-inset-bottom);
   z-index: 5;
 }
 .navbar-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  padding: 0 10px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
 }
 .navbar-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  min-height: 56px;
   color: var(--light-gray);
-  font-size: var(--fs-8);
-  padding: 12px 7px;
+  font-size: 11px;
   transition: color var(--transition-1);
 }
-.navbar-link:hover,
-.navbar-link:focus {
-  color: var(--light-gray-70);
+.navbar-link .icon {
+  font-size: 18px;
 }
-.navbar-link.active {
+.navbar-full {
+  display: none;
+}
+.navbar-link[aria-current='page'] {
   color: var(--orange-yellow-crayola);
+  font-weight: var(--fw-500);
+}
+@media (hover: hover) {
+  .navbar-link:hover {
+    color: var(--orange-yellow-crayola);
+  }
 }
 
 /* responsive larger than 580px screen */
@@ -37,39 +48,36 @@
     border-radius: 20px 20px 0 0;
   }
   .navbar-list {
-    gap: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
   }
   .navbar-link {
-    --fs-8: 14px;
-    padding-block: 20px;
+    padding: 0 10px;
+    font-size: 14px;
   }
-}
-
-/* responsive larger than 768px screen */
-@media (min-width: 768px) {
-  .navbar-link {
-    --fs-8: 15px;
+  .navbar-link .icon,
+  .navbar-short {
+    display: none;
+  }
+  .navbar-full {
+    display: block;
   }
 }
 
 /* responsive larger than 1024px screen */
 @media (min-width: 1024px) {
   .navbar {
-    position: absolute;
-    bottom: auto;
-    top: 0;
-    left: auto;
-    right: 0;
-    width: max-content;
-    border-radius: 0 20px;
-    padding: 0 20px;
-    box-shadow: none;
+    position: static;
+    border-radius: 20px;
+    box-shadow: var(--shadow-1);
+    margin-bottom: 25px;
   }
   .navbar-list {
-    gap: 30px;
-    padding: 0 20px;
+    gap: 24px;
   }
   .navbar-link {
+    font-size: 15px;
     font-weight: var(--fw-500);
   }
 }

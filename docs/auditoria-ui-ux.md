@@ -2,6 +2,17 @@
 
 Fecha: 30 de diciembre de 2026 · Versión auditada: `main` en `27769cb` · Solo diagnóstico, sin cambios en el código de la aplicación.
 
+## Estado de la implementación
+
+Fredy aprobó empezar el 29 de diciembre de 2026 y confirmó las tres tareas y el objetivo: conseguir empleo y clientes. El resto del documento describe el sitio **antes** de estos cambios.
+
+| Estado | Hallazgos |
+|---|---|
+| Resueltos | H01 a H04, H06, H08 a H12, H14 a H19, H21 a H26, H28 a H30, H32 a H34, H36, H38 a H40, H46 |
+| Resueltos con otra solución | H13 (4 cursos principales y el resto bajo demanda), H31 (iconos locales), H35 ("Disponible para proyectos" y el detalle en Contacto) |
+| Parciales | H05 (botón visible, falta el PDF), H07 (falta el resultado de cada proyecto y el rol en MovieVerse), H20 (cabecera más corta, aún separada en dos bloques), H27 (quedan enlaces de texto de menos de 44 px), H37 (quedan etiquetas en inglés en Recursos), H42, H43 (un solo componente de filtro) y H44 (botones unificados) |
+| Pendientes | H41, H45, H47 |
+
 ## Alcance y supuestos
 
 **Contexto.** La sección CONTEXTO de la solicitud traía los ejemplos de la plantilla (inventario, bodegueros). No se tomaron como datos. Se trabajó con este **supuesto, por confirmar**:

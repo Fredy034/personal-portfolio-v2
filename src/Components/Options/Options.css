@@ -1,75 +1,29 @@
 .options {
   margin: 15px auto;
-  max-height: 112px;
-  overflow: hidden;
-  transition: var(--transition-2);
+  padding-block: 10px;
   display: flex;
+  justify-content: space-between;
   align-items: center;
-  gap: 35px;
+  gap: 15px;
 }
 .options .icon-box {
-  width: 45px;
-  height: 45px;
-}
-.theme-switch {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-inline-start: auto;
-  margin: 10px 0;
+  width: 44px;
+  height: 44px;
+  font-size: 20px;
   transition: var(--transition-1);
-}
-.options .icon-box i {
-  font-size: 22px;
-  transition: var(--transition-1);
-}
-.option .icon-box i.active {
-  display: block;
-}
-.options .icon-box i:not(.active) {
-  display: none;
-}
-.options .icon-box::before {
-  transition: var(--transition-1);
-}
-.options .filter-select-box {
-  width: 50%;
-  margin: 0;
-  position: absolute;
-  z-index: 2;
-  right: 30px;
-}
-.options .select-item {
-  cursor: pointer;
 }
 
 /* hover effect */
 @media (hover: hover) {
-  .theme-switch:hover,
-  .options .icon-box:hover::before {
-    background: var(--text-gradient-yellow);
-  }
-  .theme-switch:hover i {
-    color: var(--jet);
+  .theme-switch:hover {
+    background: var(--orange-yellow-crayola);
   }
 }
 
 /* responsive larger than 580px screen */
 @media (min-width: 580px) {
   .options {
-    max-height: 180px;
-    margin: 30px auto;
-    justify-content: space-between;
-  }
-}
-
-/* responsive larger than 768px screen */
-@media (min-width: 768px) {
-  .options {
-    gap: 70px;
-  }
-  .options .filter-list {
-    margin: 0;
+    margin: 25px auto;
   }
 }
 
@@ -77,13 +31,7 @@
 @media (min-width: 1250px) {
   .options {
     width: 100%;
-    max-height: 90px;
-    padding: 0 30px;
-    margin-top: 0;
-    margin-bottom: 0;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    z-index: 1;
+    padding-inline: 20px;
+    margin-block: 0;
   }
 }

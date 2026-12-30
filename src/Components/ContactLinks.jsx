@@ -1,16 +1,25 @@
 import { useTranslation } from 'react-i18next';
+import './ContactLinks.css';
+import Icon from './Icon';
+import PageLink from './PageLink';
 
 const ContactLinks = () => {
   const { t } = useTranslation();
-  const subject = encodeURIComponent(t('portfolio-call-subject'));
 
   return (
-    <div className='call-social-container'>
-      <a href='https://www.linkedin.com/in/fredy-quintero' className='button-social'>
+    <div className='contact-links'>
+      <PageLink page='contact' className='button button-primary'>
+        <Icon name='email' />
+        {t('contact-link')}
+      </PageLink>
+      <a
+        href='https://www.linkedin.com/in/fredy-quintero'
+        target='_blank'
+        rel='noopener noreferrer'
+        className='button'
+      >
+        <Icon name='linkedin' />
         LinkedIn
-      </a>
-      <a href={`mailto:fredy034@hotmail.com?subject=${subject}`} className='button-social'>
-        {t('contact-email-link')}
       </a>
     </div>
   );

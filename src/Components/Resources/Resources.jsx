@@ -1,5 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import ArticleTitle from '../ArticleTitle';
+import '../ContactLinks.css';
+import FilterGroup from '../FilterGroup';
+import Icon from '../Icon';
 import { usePageContext } from '../usePageContext';
 import './Resources.css';
 import { resourceCategories, resourcesData } from './resourcesData';
@@ -25,26 +29,36 @@ const Resources = () => {
     return (category === 'all' || resource.category === category) && terms.every((term) => searchable.includes(term));
   });
 
+  const clearFilters = () => {
+    setQuery('');
+    setCategory('all');
+    document.getElementById('resource-search').focus();
+  };
+
   return (
     <article className={`resources${activePage === 'resources' ? ' active' : ''}`}>
       <header>
-        <h2 className='h2 article-title'>{t('resources-title')}</h2>
+        <ArticleTitle>{t('resources-title')}</ArticleTitle>
       </header>
-      <p className='about-text'>{t('resources-text-1')}</p>
+      <p className='resource-text'>{t('resources-text-1')}</p>
       <div className='resource-controls'>
         <label htmlFor='resource-search'>{t('resources-search')}</label>
         <input id='resource-search' type='search' value={query} onChange={(event) => setQuery(event.target.value)} />
-        <div className='resource-filters'>
-          {['all', ...resourceCategories].map((filter) => (
-            <button key={filter} type='button' aria-pressed={category === filter} onClick={() => setCategory(filter)}>
-              {t('resources-' + filter)}
-            </button>
-          ))}
-        </div>
+        <FilterGroup
+          label={t('resources-filter-label')}
+          options={['all', ...resourceCategories].map((id) => ({ id, label: t('resources-' + id) }))}
+          value={category}
+          onChange={setCategory}
+        />
       </div>
       <div aria-live='polite'>
         {visibleResources.length === 0 ? (
-          <p className='about-text'>{t('resources-empty')}</p>
+          <div className='resource-empty'>
+            <p>{t('resources-empty')}</p>
+            <button type='button' className='button' onClick={clearFilters}>
+              {t('resources-reset')}
+            </button>
+          </div>
         ) : (
           <ul className='resource-grid'>
             {visibleResources.map((resource) => (
@@ -52,7 +66,7 @@ const Resources = () => {
                 <h3 className='h4'>
                   <a href={resource.url} target='_blank' rel='noopener noreferrer'>
                     {resource.name}
-                    <i className='fa-solid fa-arrow-up-right-from-square' aria-hidden='true'></i>
+                    <Icon name='external' />
                   </a>
                 </h3>
                 <p>{resource.description[language]}</p>

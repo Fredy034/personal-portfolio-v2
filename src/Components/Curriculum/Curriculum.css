@@ -1,36 +1,17 @@
-.article-title {
+.resume-header {
   margin-bottom: 30px;
+}
+.resume-header .article-title {
+  margin-bottom: 20px;
 }
 
 /* education and experience  */
-.timeline,
-.skills {
+.timeline {
   margin-bottom: 30px;
-}
-.timeline .title-wrapper,
-.skills .title-wrapper,
-.technologies .title-wrapper {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 25px;
 }
 .timeline-list {
   font-size: var(--fs-6);
   margin-left: 45px;
-}
-.timeline-list > .no-experience {
-  margin-top: -20px;
-  color: var(--light-gray);
-  font-size: var(--fs-7);
-  font-weight: var(--fw-300);
-}
-.timeline-list > a.timeline-item .timeline-item-title {
-  opacity: 0.6;
-  transition: opacity 0.3s;
-}
-.timeline-list > a.timeline-item:hover .timeline-item-title {
-  opacity: 1;
 }
 .timeline-item {
   position: relative;
@@ -43,44 +24,6 @@
   align-items: center;
   gap: 15px;
   margin-bottom: 7px;
-}
-.timeline-title-course {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-}
-.course-row-1 {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.course-row-1 img {
-  background: var(--border-gradient-onyx);
-  border: 1px solid var(--jet);
-  width: 56px;
-  height: 28px;
-  padding: 4px 6px;
-  object-fit: contain;
-  border-radius: 6px;
-}
-.course-date {
-  font-size: var(--fs-7);
-  color: var(--vegas-gold);
-  font-weight: var(--fw-400);
-  min-width: 75px;
-  letter-spacing: 0.5px;
-  display: inline-block;
-}
-.course-row-2 {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  margin-left: 0;
-}
-.course-row-2 .timeline-item-title {
-  font-size: var(--fs-6);
-  line-height: 1.3;
 }
 .timeline-item-link {
   text-decoration: none;
@@ -95,11 +38,6 @@
   color: var(--vegas-gold);
   font-weight: var(--fw-400);
   text-decoration: underline;
-}
-.course-row-2 .timeline-item-subtitle {
-  color: var(--light-gray-70);
-  font-size: var(--fs-8);
-  font-weight: var(--fw-300);
 }
 .timeline-item-title {
   font-size: var(--fs-6);
@@ -126,14 +64,10 @@
   gap: 6px;
   font-size: var(--fs-7);
 }
-.timeline-year i {
-  font-size: 12px;
-}
 .timeline-place {
   margin-bottom: 6px;
 }
-.timeline-list span,
-.timeline-list i {
+.timeline-list span {
   color: var(--vegas-gold);
   font-weight: var(--fw-400);
   line-height: 1.6;
@@ -171,6 +105,7 @@
   font-weight: var(--fw-300);
   display: inline-block;
 }
+
 .professional-card-link {
   display: inline-block;
   margin-top: 8px;
@@ -178,13 +113,6 @@
   font-size: var(--fs-8);
   font-weight: var(--fw-400);
   text-decoration: none;
-}
-.timeline-text-list {
-  margin-block: 5px;
-  margin-left: 20px;
-}
-.timeline-text-list-item {
-  list-style-type: circle;
 }
 
 .skills-list-experience {
@@ -200,55 +128,54 @@
   margin-bottom: 4px;
 }
 
+
+
+
+.timeline-text-list {
+  padding-left: 18px;
+}
+.timeline-text-list li {
+  list-style-type: disc;
+  margin-bottom: 5px;
+}
+.course-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 2px 14px;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--jet);
+}
+.course-item img {
+  grid-row: span 2;
+  background: var(--border-gradient-onyx);
+  border: 1px solid var(--jet);
+  border-radius: 6px;
+  width: 76px;
+  height: 32px;
+  padding: 6px 10px;
+  object-fit: contain;
+}
+.course-title {
+  color: var(--white-2);
+  font-size: var(--fs-6);
+  line-height: 1.4;
+}
+.course-item:hover .course-title {
+  text-decoration: underline;
+}
+.course-date {
+  color: var(--vegas-gold);
+  font-size: 13px;
+}
 .courses-toggle-btn {
   margin-top: 18px;
-  margin-left: 45px;
-  padding: 0;
-  border: none;
-  background: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--light-gray-70);
-  font-size: var(--fs-5);
-  font-weight: var(--fw-300);
-  cursor: pointer;
-  transition: var(--transition-1);
-  border-bottom: 1px solid var(--eerie-black-2);
-}
-
-.courses-toggle-btn:hover {
-  color: var(--vegas-gold);
-  border-bottom-color: var(--vegas-gold);
-}
-
-.courses-toggle-btn:active {
-  color: var(--vegas-gold);
 }
 
 /* responsive larger than 580px screen */
 @media (min-width: 580px) {
   .timeline-list {
     margin-left: 65px;
-  }
-  .timeline-title-course {
-    flex-direction: row;
-    align-items: center;
-    gap: 18px;
-  }
-  .course-row-1 {
-    gap: 14px;
-  }
-  .course-row-1 img {
-    width: 76px;
-    height: 32px;
-    padding: 6px 10px;
-  }
-  .course-row-2 {
-    flex-direction: row;
-    align-items: center;
-    gap: 10px;
-    margin-left: 0;
   }
   .timeline-item:not(:last-child)::before {
     left: -40px;
@@ -257,9 +184,6 @@
     height: 8px;
     width: 8px;
     left: -43px;
-  }
-  .courses-toggle-btn {
-    margin-left: 65px;
   }
 }
 

@@ -15,7 +15,7 @@ function translateFields(data, language, fields) {
 
 export const translateContacts = (data, language) => translateFields(data, language, ['title', 'linkText']);
 
-export const translateProjects = (data, language) => translateFields(data, language, ['title', 'made', 'description']);
+export const translateProjects = (data, language) => translateFields(data, language, ['title', 'made', 'description', 'role']);
 
 export const translateEducation = (data, language) => translateFields(data, language, ['title', 'date', 'description']);
 
@@ -25,7 +25,7 @@ export const translateSkills = (data, language) => translateFields(data, languag
 
 export const translateCourses = (data, language) => translateFields(data, language, ['title', 'date']);
 
-export const translateService = (data, language) => translateFields(data, language, ['alt', 'title', 'text']);
+export const translateWork = (data, language) => translateFields(data, language, ['title', 'text', 'link']);
 
 export const translateResources = (data, language) => {
   return data.map((item) => {

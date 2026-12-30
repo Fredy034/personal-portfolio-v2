@@ -23,8 +23,7 @@
   --dark-light-gray: hsl(0, 0%, 84%);
   --dark-light-gray-70: hsla(0, 0%, 84%, 0.7);
   --dark-bittersweet-shimmer: hsl(0, 43%, 51%);
-  --dark-navbar: hsla(240, 1%, 17%, 0.75);
-  --dark-green: rgb(163 230 53);
+  --dark-navbar: hsla(240, 1%, 17%, 0.92);
 
   /*-----------------------------------*\
   * #COLORS LIGHT THEME
@@ -45,13 +44,12 @@
   --light-smoky-black: hsl(0, 0%, 97%);
   --light-white-1: hsl(0, 0%, 0%);
   --light-white-2: hsl(0, 0%, 2%);
-  --light-orange-yellow-crayola: hsl(45, 100%, 42%);
-  --light-vegas-gold: hsl(45, 54%, 58%);
-  --light-light-gray: hsl(0, 0%, 44%);
-  --light-light-gray-70: hsla(0, 0%, 44%, 0.7);
+  --light-orange-yellow-crayola: hsl(45, 100%, 21%);
+  --light-vegas-gold: hsl(45, 80%, 21%);
+  --light-light-gray: hsl(0, 0%, 28%);
+  --light-light-gray-70: hsl(0, 0%, 36%);
   --light-bittersweet-shimmer: hsl(0, 43%, 21%);
-  --light-navbar: hsla(240, 1%, 85%, 0.75);
-  --light-green: rgb(94, 135, 28);
+  --light-navbar: hsla(240, 1%, 88%, 0.92);
 
   /*-----------------------------------*\
   * #TYPOGRAPHY
@@ -67,7 +65,7 @@
   --fs-5: 15px;
   --fs-6: 14px;
   --fs-7: 13px;
-  --fs-8: 11px;
+  --fs-8: 12px;
   /* font-weight */
   --fw-300: 300;
   --fw-400: 400;
@@ -123,7 +121,11 @@
   --light-gray-70: var(--dark-light-gray-70);
   --bittersweet-shimmer: var(--dark-bittersweet-shimmer);
   --navbar-color: var(--dark-navbar);
-  --green: var(--dark-green);
+
+  /* accent as a background or decoration; use orange-yellow-crayola for text */
+  --accent-fill: var(--dark-text-gradient-yellow);
+  --accent-dot: hsl(45, 100%, 72%);
+  --on-accent: hsl(240, 2%, 12%);
 }
 
 [data-theme='light'] {
@@ -151,7 +153,11 @@
   --light-gray-70: var(--light-light-gray-70);
   --bittersweet-shimmer: var(--light-bittersweet-shimmer);
   --navbar-color: var(--light-navbar);
-  --green: var(--light-green);
+
+  /* accent as a background or decoration; use orange-yellow-crayola for text */
+  --accent-fill: linear-gradient(to right, hsl(45, 100%, 50%), hsl(35, 100%, 50%));
+  --accent-dot: hsl(45, 100%, 42%);
+  --on-accent: hsl(240, 2%, 12%);
 }
 
 /*-----------------------------------*\
@@ -171,7 +177,6 @@ li {
   list-style: none;
 }
 img,
-ion-icon,
 a,
 button,
 time,
@@ -196,10 +201,19 @@ textarea {
   background: var(--orange-yellow-crayola);
   color: var(--smoky-black);
 }
-:focus {
-  outline-color: var(--orange-yellow-crayola);
+:focus-visible {
+  outline: 2px solid var(--orange-yellow-crayola);
+  outline-offset: 3px;
+}
+.icon {
+  display: block;
+  flex-shrink: 0;
+  height: 1em;
+  max-width: 1.25em;
 }
 html {
+  /* keeps focused elements clear of the fixed bottom menu */
+  scroll-padding-bottom: 90px;
   font-family: var(--ff-poppins);
 }
 body {
@@ -249,5 +263,16 @@ body {
   }
   body::-webkit-scrollbar-button {
     height: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
