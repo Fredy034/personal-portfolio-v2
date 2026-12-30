@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { translateCourses, translateEducation, translateExperience } from '../../helpers/translate';
-import { usePageContext } from '../PageContext';
+import { usePageContext } from '../usePageContext';
 import './Curriculum.css';
 import { CoursesData, EducationData, ExperienceData } from './curriculumData';
 

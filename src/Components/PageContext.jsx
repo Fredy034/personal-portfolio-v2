@@ -1,7 +1,6 @@
 import PropTypes from 'prop-types';
-import { createContext, useContext, useEffect, useState } from 'react';
-
-const PageContext = createContext();
+import { useEffect, useState } from 'react';
+import { PageContext } from './usePageContext';
 
 const getPageFromUrl = () => {
   const path = window.location.pathname;
@@ -34,5 +33,3 @@ export const PageProvider = ({ children }) => {
 PageProvider.propTypes = {
   children: PropTypes.node.isRequired,
 };
-
-export const usePageContext = () => useContext(PageContext);

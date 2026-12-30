@@ -21,8 +21,8 @@ This repository contains the source code for my personal portfolio website, show
 
 ### Prerequisites
 
-- Node.js (v18 or later recommended)
-- npm or yarn
+- Node.js (v22 or later)
+- npm
 
 ### Installation
 
@@ -33,7 +33,7 @@ This repository contains the source code for my personal portfolio website, show
    ```
 2. Install dependencies:
    ```bash
-   npm install
+   npm ci
    ```
 
 ### Running the Development Server

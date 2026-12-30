@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { usePageContext } from '../PageContext';
+import { usePageContext } from '../usePageContext';
 import './Contact.css';
 import { useTranslation } from 'react-i18next';
 
