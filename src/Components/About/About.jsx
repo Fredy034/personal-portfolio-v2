@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { translateService } from '../../helpers/translate';
-import { usePageContext } from '../PageContext';
+import { usePageContext } from '../usePageContext';
 import ContactLinks from '../ContactLinks';
 import './About.css';
 import { ServicesData } from './aboutData';

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { usePageContext } from '../PageContext';
+import { usePageContext } from '../usePageContext';
 import ContactLinks from '../ContactLinks';
 import './Portfolio.css';
 import { ArchiveData, ProjectsData } from './portfolioData';

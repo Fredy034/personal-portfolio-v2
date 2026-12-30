@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { usePageContext } from '../PageContext';
+import { usePageContext } from '../usePageContext';
 import './Resources.css';
 import { resourceCategories, resourcesData } from './resourcesData';
 

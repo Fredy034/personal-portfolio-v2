@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { usePageContext } from '../PageContext';
+import { usePageContext } from '../usePageContext';
 import './Contact.css';
 
 const EMAIL = 'fredy034@hotmail.com';

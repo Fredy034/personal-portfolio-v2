@@ -1,10 +1,9 @@
 import PropTypes from 'prop-types';
-import { createContext, useContext, useEffect, useState } from 'react';
-
-const PageContext = createContext();
+import { useEffect, useState } from 'react';
+import { PageContext } from './usePageContext';
 
 // Sections that can be opened by address. Keep in sync with the Navbar options.
-const PAGES = ['about', 'curriculum', 'skills', 'portfolio', 'resources'];
+const PAGES = ['about', 'curriculum', 'skills', 'portfolio', 'resources', 'contact'];
 const DEFAULT_PAGE = 'about';
 
 const getPathForPage = (page) => `/portfolio/${page}`;
@@ -50,5 +49,3 @@ export const PageProvider = ({ children }) => {
 PageProvider.propTypes = {
   children: PropTypes.node.isRequired,
 };
-
-export const usePageContext = () => useContext(PageContext);

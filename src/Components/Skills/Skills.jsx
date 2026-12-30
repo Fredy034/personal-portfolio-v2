@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { translateSkills } from '../../helpers/translate';
-import { usePageContext } from '../PageContext';
+import { usePageContext } from '../usePageContext';
 import './Skills.css';
 import { OtherTechnologiesData, SkillsData } from './skillsData';
 
