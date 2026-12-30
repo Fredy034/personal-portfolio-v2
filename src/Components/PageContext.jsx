@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { PageContext } from './usePageContext';
 
 // Sections that can be opened by address. Keep in sync with the Navbar options.
-const PAGES = ['about', 'curriculum', 'skills', 'portfolio', 'resources'];
+const PAGES = ['about', 'curriculum', 'skills', 'portfolio', 'resources', 'contact'];
 const DEFAULT_PAGE = 'about';
 
 const getPathForPage = (page) => `/portfolio/${page}`;
