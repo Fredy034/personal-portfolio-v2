@@ -4,8 +4,7 @@
   "navbar-option-3": "Habilidades",
   "navbar-option-4": "Portafolio",
   "navbar-option-5": "Recursos",
-  "navbar-option-6": "Blog",
-  "navbar-option-7": "Contacto",
+  "navbar-option-6": "Contacto",
 
   "options-language-1": "Inglés",
   "options-language-2": "Español",
@@ -21,8 +20,6 @@
   "about-text-1": "Soy Fredy, ingeniero informático y desarrollador Full Stack. Lo que más disfruto del desarrollo web es darle forma a una idea hasta que alguien pueda usarla. Me gusta cuidar los detalles de la interfaz, entender cómo funciona todo por debajo y aprender algo nuevo en el camino. El frontend es la parte que más disfruto, aunque también me interesa lo que pasa del lado del servidor.",
   "about-text-2": "En Postobón trabajo como analista de sistemas y colaboro con otros equipos para desarrollar y mantener las aplicaciones que usan en su día a día. Me gusta escuchar cómo trabaja la gente antes de decidir qué construir. También disfruto trabajar con personas que ven el mismo problema desde otro ángulo y revisar los detalles que hacen que una aplicación sea más fácil de usar. Si tienes una idea o quieres hablar de una oportunidad para trabajar juntos, escríbeme.",
   "about-subtitle-1": "Lo que estoy haciendo",
-  "about-subtitle-2": "Testimonios",
-  "about-subtitle-3": "Clientes",
 
   "skills-title": "Habilidades",
   "skills-text-1": "Aunque disfruto especialmente el frontend, me gusta seguir el recorrido completo de una funcionalidad: desde lo que alguien ve en pantalla hasta cómo se guardan sus datos. En el trabajo suelo moverme entre Angular, .NET y SQL Server. Para mis proyectos personales también uso React y Next.js.",
@@ -72,7 +69,9 @@
   "contact-title": "Contacto",
   "contact-subtitle-1": "Formulario de Contacto",
   "contact-placeholder-1": "Nombre completo",
-  "contact-placeholder-2": "Correo electrónico",
-  "contact-placeholder-3": "Tu mensaje",
-  "contact-button": "Enviar Mensaje"
+  "contact-placeholder-2": "Tu mensaje",
+  "contact-button": "Enviar Mensaje",
+  "contact-email-subject": "Mensaje de",
+  "contact-note": "Se abrirá tu aplicación de correo con el mensaje listo para enviar. También puedes escribirme a",
+  "contact-map-title": "Mapa de Itagüí, Antioquia, Colombia"
 }

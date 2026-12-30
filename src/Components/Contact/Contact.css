@@ -92,11 +92,17 @@ textarea.form-input::-webkit-resizer {
 .form-btn:hover::before {
   background: var(--bg-gradient-yellow-2);
 }
-.form-btn:disabled:hover {
-  background: var(--border-gradient-onyx);
+
+.form-note {
+  margin-top: 20px;
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
 }
-.form-btn:disabled:hover::before {
-  background: var(--bg-gradient-jet);
+.form-note a {
+  display: inline;
+  color: var(--orange-yellow-crayola);
 }
 
 /* responsive larger than 580px screen */
@@ -126,9 +132,6 @@ textarea.form-input::-webkit-resizer {
 
 /* responsive larger than 768px screen */
 @media (min-width: 768px) {
-  .input-wrapper {
-    grid-template-columns: 1fr 1fr;
-  }
   .form-btn {
     width: max-content;
     margin-left: auto;

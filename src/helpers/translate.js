@@ -27,8 +27,6 @@ export const translateCourses = (data, language) => translateFields(data, langua
 
 export const translateService = (data, language) => translateFields(data, language, ['alt', 'title', 'text']);
 
-export const translateTestimonials = (data, language) => translateFields(data, language, ['text']);
-
 export const translateResources = (data, language) => {
   return data.map((item) => {
     const translated = { ...item };
