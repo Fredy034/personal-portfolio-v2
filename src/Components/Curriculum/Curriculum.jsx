@@ -112,17 +112,9 @@ const Curriculum = () => {
               </div>
               <p className='timeline-text'>{education.description}</p>
               {education.professionalCard && (
-                <>
-                  <p className='timeline-text professional-card'>{t('curriculum-professional-card')}: </p>
-                  <a
-                    href={education.professionalCard}
-                    target='_blank'
-                    rel='noopener noreferrer'
-                    className='professional-card-link'
-                  >
-                    011246-0790641 ANT
-                  </a>
-                </>
+                <p className='timeline-text'>
+                  {t('curriculum-professional-card')}: {education.professionalCard}
+                </p>
               )}
             </li>
           ))}
