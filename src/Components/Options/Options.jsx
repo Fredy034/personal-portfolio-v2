@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { savePreference } from '../../helpers/storage';
 import FilterGroup from '../FilterGroup';
 import Icon from '../Icon';
 import { useTheme } from '../useTheme';
@@ -15,7 +16,7 @@ const Options = () => {
   const { theme, toggleTheme } = useTheme();
 
   const changeLanguage = (id) => {
-    localStorage.setItem('lang', LANGUAGES.find((language) => language.id === id).saved);
+    savePreference('lang', LANGUAGES.find((language) => language.id === id).saved);
     i18n.changeLanguage(id);
   };
 
