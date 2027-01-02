@@ -1,0 +1,15 @@
+.privacy-text {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+  margin-top: 6px;
+}
+.privacy-section {
+  margin-top: 24px;
+}
+.privacy-text a {
+  display: inline;
+  color: var(--orange-yellow-crayola);
+  text-decoration: underline;
+}
