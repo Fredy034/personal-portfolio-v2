@@ -81,6 +81,7 @@
   "contact-text": "Escríbeme si tienes una oportunidad laboral o un proyecto. Trabajo a tiempo completo, así que tomo proyectos paralelos que no necesiten dedicación exclusiva.",
   "contact-name": "Nombre completo",
   "contact-message": "Mensaje",
+  "contact-licenses": "Licencias de terceros",
   "contact-copy": "Copiar correo de Fredy",
   "contact-status-opened": "Revisa tu aplicación de correo y envía el mensaje desde allí. Si no se abrió, escríbeme a {{email}}.",
   "contact-status-copied": "Correo copiado: {{email}}",
