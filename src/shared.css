@@ -1,0 +1,225 @@
+/* Parts used by several sections. Styles of a single section live in its own .module.css file. */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  padding: 15px;
+  box-shadow: var(--shadow-small);
+  transition: var(--transition-slow);
+  z-index: 1;
+}
+.icon-box {
+  position: relative;
+  background: var(--border-icon);
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-badge);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  color: var(--accent-text);
+  box-shadow: var(--shadow-small);
+  z-index: 1;
+}
+.icon-box::before {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  background: var(--surface-icon);
+  border-radius: inherit;
+  z-index: -1;
+}
+article {
+  display: none;
+}
+article.active {
+  display: block;
+  animation: fade 0.5s ease backwards;
+}
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.h2,
+.h3,
+.h4 {
+  color: var(--text);
+}
+.h2 {
+  font-size: var(--size-title);
+}
+.h3 {
+  font-size: var(--size-heading);
+}
+.h4 {
+  font-size: var(--size-subheading);
+}
+.article-title {
+  position: relative;
+  padding-bottom: 7px;
+  margin-bottom: 30px;
+}
+/* Receives focus only from code, when the section changes. */
+.article-title:focus-visible {
+  outline: none;
+}
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--tap-size);
+  color: var(--accent-text);
+  font-size: var(--size-body);
+  font-weight: var(--weight-medium);
+}
+.text-link:hover {
+  text-decoration: underline;
+}
+.title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.article-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  height: 3px;
+  background: var(--accent-line);
+  border-radius: 3px;
+}
+.card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface-card);
+}
+.card-text {
+  color: var(--text-muted);
+  font-size: var(--size-card);
+  font-weight: var(--weight-light);
+  line-height: 1.6;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tags li {
+  padding: 2px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  color: var(--text-muted);
+  font-size: var(--size-caption);
+}
+.form-field {
+  margin-bottom: 20px;
+}
+.form-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: var(--size-body);
+}
+.form-input {
+  color: var(--text);
+  font-size: var(--size-input);
+  font-weight: var(--weight-regular);
+  padding: 12px 16px;
+  border: 1px solid var(--text-subtle);
+  border-radius: var(--radius-control);
+  transition: border-color var(--transition-fast);
+}
+textarea.form-input {
+  min-height: 140px;
+  resize: vertical;
+}
+.form-input:user-invalid {
+  border-color: var(--danger);
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--tap-size);
+  padding: 10px 20px;
+  border: 1px solid var(--text-subtle);
+  border-radius: var(--radius-control);
+  color: var(--text);
+  font-size: var(--size-control);
+  font-weight: var(--weight-medium);
+  text-align: center;
+  transition: var(--transition-fast);
+}
+.button-primary {
+  background: var(--accent-fill);
+  border-color: transparent;
+  color: var(--on-accent);
+}
+@media (hover: hover) {
+  .button:hover {
+    border-color: var(--accent-text);
+    color: var(--accent-text);
+  }
+  .button-primary:hover {
+    color: var(--on-accent);
+    filter: brightness(1.08);
+  }
+}
+
+/* responsive larger than 580px screen */
+@media (min-width: 580px) {
+  .panel {
+    width: 520px;
+    margin-inline: auto;
+    padding: 30px;
+  }
+  .article-title {
+    font-weight: var(--weight-semibold);
+    padding-bottom: 15px;
+  }
+  .article-title::after {
+    width: 40px;
+    height: 5px;
+  }
+  .icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    font-size: 18px;
+  }
+}
+
+/* responsive larger than 768px screen */
+@media (min-width: 768px) {
+  .panel {
+    width: 700px;
+  }
+}
+
+/* responsive larger than 1024px screen */
+@media (min-width: 1024px) {
+  .panel {
+    width: 950px;
+    box-shadow: var(--shadow-large);
+  }
+}
+
+/* responsive larger than 1250px screen */
+@media (min-width: 1250px) {
+  .panel {
+    width: 100%;
+  }
+  article {
+    flex: 1;
+  }
+}

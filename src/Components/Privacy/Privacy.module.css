@@ -1,0 +1,15 @@
+.text {
+  color: var(--text-muted);
+  font-size: var(--size-body);
+  font-weight: var(--weight-light);
+  line-height: 1.6;
+  margin-top: 6px;
+}
+.section {
+  margin-top: 24px;
+}
+.text a {
+  display: inline;
+  color: var(--accent-text);
+  text-decoration: underline;
+}

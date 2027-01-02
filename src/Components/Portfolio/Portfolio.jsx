@@ -5,7 +5,7 @@ import ArticleTitle from '../ArticleTitle';
 import ContactLinks from '../ContactLinks';
 import FilterGroup from '../FilterGroup';
 import { usePageContext } from '../usePageContext';
-import './Portfolio.css';
+import styles from './Portfolio.module.css';
 import ProjectArchive from './ProjectArchive';
 import ProjectLinks from './ProjectLinks';
 import { ArchiveData, ProjectsData } from './portfolioData';
@@ -27,29 +27,29 @@ const Portfolio = () => {
   const visibleProjects = Projects.filter((project) => type === 'all' || project.type === type);
 
   return (
-    <article className={`portfolio${activePage === 'portfolio' ? ' active' : ''}`}>
+    <article className={`panel${activePage === 'portfolio' ? ' active' : ''}`}>
       <header>
         <ArticleTitle>{t('portfolio-title')}</ArticleTitle>
       </header>
-      <section className='projects' aria-label={t('portfolio-title')}>
+      <section aria-label={t('portfolio-title')}>
         <FilterGroup label={t('portfolio-filter-label')} options={types} value={type} onChange={setType} />
-        <ul className='project-list'>
+        <ul className={styles.projectList}>
           {visibleProjects.map((project) => (
-            <li key={project.id} className='project-item'>
+            <li key={project.id} className={styles.projectItem}>
               <img
-                className='project-img'
+                className={styles.projectImg}
                 src={project.image}
                 alt=''
                 width='800'
                 height='450'
                 loading='lazy'
               />
-              <h3 className='project-title'>{project.title}</h3>
-              <p className='project-meta'>
+              <h3 className={styles.projectTitle}>{project.title}</h3>
+              <p className={styles.projectMeta}>
                 {project.made} · {project.date}
               </p>
-              <p className='project-description'>{project.description}</p>
-              <p className='project-description'>
+              <p className={styles.projectDescription}>{project.description}</p>
+              <p className={styles.projectDescription}>
                 <strong>{t('portfolio-role')}:</strong> {project.role}
               </p>
               <ul className='tags'>
@@ -63,10 +63,10 @@ const Portfolio = () => {
         </ul>
         <ProjectArchive projects={Archive} />
       </section>
-      <section className='call-to-action'>
+      <section className={styles.callToAction}>
         <div>
           <h3 className='h3'>{t('portfolio-call-title')}</h3>
-          <p className='call-text'>{t('portfolio-call-text')}</p>
+          <p className={styles.callText}>{t('portfolio-call-text')}</p>
         </div>
         <ContactLinks />
       </section>

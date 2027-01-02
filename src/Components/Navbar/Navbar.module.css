@@ -3,42 +3,42 @@
   bottom: 0;
   left: 0;
   width: 100%;
-  background: var(--navbar-color);
+  background: var(--surface-menu);
   backdrop-filter: blur(10px);
-  border: 1px solid var(--jet);
+  border: 1px solid var(--border);
   border-radius: 12px 12px 0 0;
-  box-shadow: var(--shadow-2);
+  box-shadow: var(--shadow-float);
   padding-bottom: env(safe-area-inset-bottom);
   z-index: 5;
 }
-.navbar-list {
+.navbarList {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
 }
-.navbar-link {
+.navbarLink {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 4px;
   min-height: 56px;
-  color: var(--light-gray);
-  font-size: 11px;
-  transition: color var(--transition-1);
+  color: var(--text-muted);
+  font-size: var(--size-tab);
+  transition: color var(--transition-fast);
 }
-.navbar-link .icon {
+.navbarLink :global(.icon) {
   font-size: 18px;
 }
-.navbar-full {
+.navbarFull {
   display: none;
 }
-.navbar-link[aria-current='page'] {
-  color: var(--orange-yellow-crayola);
-  font-weight: var(--fw-500);
+.navbarLink[aria-current='page'] {
+  color: var(--accent-text);
+  font-weight: var(--weight-medium);
 }
 @media (hover: hover) {
-  .navbar-link:hover {
-    color: var(--orange-yellow-crayola);
+  .navbarLink:hover {
+    color: var(--accent-text);
   }
 }
 
@@ -47,20 +47,20 @@
   .navbar {
     border-radius: 20px 20px 0 0;
   }
-  .navbar-list {
+  .navbarList {
     display: flex;
     justify-content: center;
     gap: 8px;
   }
-  .navbar-link {
+  .navbarLink {
     padding: 0 10px;
-    font-size: 14px;
+    font-size: var(--size-card);
   }
-  .navbar-link .icon,
-  .navbar-short {
+  .navbarLink :global(.icon),
+  .navbarShort {
     display: none;
   }
-  .navbar-full {
+  .navbarFull {
     display: block;
   }
 }
@@ -70,18 +70,18 @@
   .navbar {
     position: static;
     height: var(--bar-height);
-    background: var(--eerie-black-2);
-    border-radius: 20px;
-    box-shadow: var(--shadow-1);
+    background: var(--surface);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--shadow-small);
     margin-bottom: 25px;
   }
-  .navbar-list {
+  .navbarList {
     height: 100%;
     align-items: center;
     gap: 24px;
   }
-  .navbar-link {
-    font-size: 15px;
-    font-weight: var(--fw-500);
+  .navbarLink {
+    font-size: var(--size-control);
+    font-weight: var(--weight-medium);
   }
 }

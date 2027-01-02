@@ -1,60 +1,60 @@
-.resource-text {
-  color: var(--light-gray);
-  font-size: var(--fs-6);
-  font-weight: var(--fw-300);
+.resourceText {
+  color: var(--text-muted);
+  font-size: var(--size-body);
+  font-weight: var(--weight-light);
   line-height: 1.6;
   margin-bottom: 25px;
 }
-.resource-controls {
+.resourceControls {
   margin-bottom: 30px;
 }
-.resource-controls .form-field {
+.resourceControls :global(.form-field) {
   margin-bottom: 12px;
 }
-.resource-section {
+.resourceSection {
   margin-bottom: 35px;
 }
-.resource-section .title-wrapper {
+.resourceSection :global(.title-wrapper) {
   margin-bottom: 20px;
 }
-.resource-grid {
+.resourceGrid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 16px;
 }
-.resource-card {
+.resourceCard {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
-.resource-card a {
+.resourceCard a {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--white-2);
+  color: var(--text);
 }
-.resource-card a .icon {
-  color: var(--orange-yellow-crayola);
+.resourceCard a :global(.icon) {
+  color: var(--accent-text);
   font-size: 0.75em;
 }
-.resource-card a:hover {
-  color: var(--orange-yellow-crayola);
+.resourceCard a:hover {
+  color: var(--accent-text);
 }
-.resource-card .tags {
+.resourceCard :global(.tags) {
   margin-top: auto;
   padding-top: 4px;
 }
-.resource-empty {
+.resourceEmpty {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 15px;
-  color: var(--light-gray);
+  color: var(--text-muted);
 }
 
 /* responsive larger than 768px screen */
 @media (min-width: 768px) {
-  .resource-grid {
+  .resourceGrid {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
   }

@@ -3,13 +3,13 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { translateContacts } from '../../helpers/translate';
 import Icon from '../Icon';
-import './Sidebar.css';
+import styles from './Sidebar.module.css';
 import { ContactData, SocialData } from './sidebarData';
 
 const AVAILABILITY = {
-  free: { className: '', label: 'sidebar-availability-1' },
-  busy: { className: 'offline', label: 'sidebar-availability-2' },
-  limited: { className: 'limited', label: 'sidebar-availability-3' },
+  free: { className: styles.free, label: 'sidebar-availability-1' },
+  busy: { className: styles.busy, label: 'sidebar-availability-2' },
+  limited: { className: styles.limited, label: 'sidebar-availability-3' },
 };
 
 const Sidebar = ({ isAvailable = 'busy' }) => {
@@ -25,23 +25,23 @@ const Sidebar = ({ isAvailable = 'busy' }) => {
   }, []);
 
   return (
-    <aside className={`sidebar${isActive ? ' active' : ''}`} aria-label={t('sidebar-label')}>
-      <div className='sidebar-info'>
-        <figure className='avatar-box'>
-          <img className='hover-hidden' src='/images/avatar/my-avatar.webp' alt='' width='150' height='150' />
-          <img className='hover-flex' src='/images/avatar/my-avatar-blink.webp' alt='' width='150' height='150' />
+    <aside className={`panel ${styles.sidebar}${isActive ? ` ${styles.expanded}` : ''}`} aria-label={t('sidebar-label')}>
+      <div className={styles.sidebarInfo}>
+        <figure className={styles.avatarBox}>
+          <img className={styles.hoverHidden} src='/images/avatar/my-avatar.webp' alt='' width='150' height='150' />
+          <img className={styles.hoverFlex} src='/images/avatar/my-avatar-blink.webp' alt='' width='150' height='150' />
         </figure>
-        <div className='info-content'>
-          <h1 className='name'>Fredy Quintero</h1>
-          <p className='title'>{t('sidebar-title')}</p>
-          <div className='availability-container'>
-            <span className={`availability-status ${availability.className}`}></span>
-            <span className='availability-title'>{t(availability.label)}</span>
+        <div className={styles.infoContent}>
+          <h1 className={styles.name}>Fredy Quintero</h1>
+          <p className={styles.title}>{t('sidebar-title')}</p>
+          <div className={styles.availabilityContainer}>
+            <span className={`${styles.availabilityStatus} ${availability.className}`}></span>
+            <span className={styles.availabilityTitle}>{t(availability.label)}</span>
           </div>
         </div>
         <button
           type='button'
-          className='info_more-btn'
+          className={styles.infoMoreBtn}
           aria-expanded={isActive}
           aria-controls='sidebar-contacts'
           onClick={() => setIsActive(!isActive)}
@@ -50,32 +50,32 @@ const Sidebar = ({ isAvailable = 'busy' }) => {
           <Icon name={isActive ? 'chevronUp' : 'chevronDown'} />
         </button>
       </div>
-      <div className='sidebar-info_more' id='sidebar-contacts'>
-        <div className='separator'></div>
-        <ul className='contacts-list'>
+      <div className={styles.sidebarInfoMore} id='sidebar-contacts'>
+        <div className={styles.separator}></div>
+        <ul className={styles.contactsList}>
           {Contacts.map((item) => (
-            <li key={item.id} className='contact-item'>
+            <li key={item.id} className={styles.contactItem}>
               <div className='icon-box'>
                 <Icon name={item.icon} />
               </div>
-              <div className='contact-info'>
-                <p className='contact-title'>{item.title}</p>
+              <div className={styles.contactInfo}>
+                <p className={styles.contactTitle}>{item.title}</p>
                 {item.link ? (
-                  <a href={item.link} className='contact-link'>
+                  <a href={item.link} className={styles.contactLink}>
                     {item.linkText}
                   </a>
                 ) : (
-                  <p className='contact-text'>{item.linkText}</p>
+                  <p className={styles.contactText}>{item.linkText}</p>
                 )}
               </div>
             </li>
           ))}
         </ul>
-        <div className='separator'></div>
-        <ul className='social-list'>
+        <div className={styles.separator}></div>
+        <ul className={styles.socialList}>
           {SocialData.map((item) => (
-            <li key={item.id} className='social-item'>
-              <a href={item.link} target='_blank' rel='noopener noreferrer' className='social-link' aria-label={item.alt}>
+            <li key={item.id} className={styles.socialItem}>
+              <a href={item.link} target='_blank' rel='noopener noreferrer' className={styles.socialLink} aria-label={item.alt}>
                 <Icon name={item.icon} />
               </a>
             </li>

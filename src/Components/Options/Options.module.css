@@ -6,17 +6,17 @@
   align-items: center;
   gap: 15px;
 }
-.options .icon-box {
-  width: 44px;
-  height: 44px;
+.options :global(.icon-box) {
+  width: var(--tap-size);
+  height: var(--tap-size);
   font-size: 20px;
-  transition: var(--transition-1);
+  transition: var(--transition-fast);
 }
 
 /* hover effect */
 @media (hover: hover) {
-  .theme-switch:hover {
-    background: var(--orange-yellow-crayola);
+  .themeSwitch:hover {
+    background: var(--accent-text);
   }
 }
 

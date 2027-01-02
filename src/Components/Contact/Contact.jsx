@@ -1,11 +1,10 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import ArticleTitle from '../ArticleTitle';
-import '../ContactLinks.css';
 import Icon from '../Icon';
 import PageLink from '../PageLink';
 import { usePageContext } from '../usePageContext';
-import './Contact.css';
+import styles from './Contact.module.css';
 import { EMAIL } from './email';
 
 const Contact = () => {
@@ -35,12 +34,12 @@ const Contact = () => {
   };
 
   return (
-    <article className={`contact${activePage === 'contact' ? ' active' : ''}`}>
+    <article className={`panel${activePage === 'contact' ? ' active' : ''}`}>
       <header>
         <ArticleTitle>{t('contact-title')}</ArticleTitle>
       </header>
-      <p className='contact-intro'>{t('contact-text')}</p>
-      <form className='contact-form' onSubmit={handleSubmit}>
+      <p className={styles.contactIntro}>{t('contact-text')}</p>
+      <form onSubmit={handleSubmit}>
         <div className='form-field'>
           <label htmlFor='contact-name'>{t('contact-name')}</label>
           <input id='contact-name' type='text' name='fullname' className='form-input' autoComplete='name' required />
@@ -49,10 +48,10 @@ const Contact = () => {
           <label htmlFor='contact-message'>{t('contact-message')}</label>
           <textarea id='contact-message' name='message' className='form-input' required></textarea>
         </div>
-        <p className='form-note form-privacy'>
+        <p className={`${styles.formNote} ${styles.formPrivacy}`}>
           {t('contact-privacy')} <PageLink page='privacy'>{t('privacy-title')}</PageLink>.
         </p>
-        <div className='form-actions'>
+        <div className={styles.formActions}>
           <button className='button button-primary' type='submit'>
             <Icon name='send' />
             {t('contact-button')}
@@ -62,14 +61,14 @@ const Contact = () => {
             {t('contact-copy')}
           </button>
         </div>
-        <p className='form-status' role='status'>
+        <p className={styles.formStatus} role='status'>
           {status && t(status, { email: EMAIL })}
         </p>
-        <p className='form-note'>
+        <p className={styles.formNote}>
           {t('contact-note')} <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
         </p>
       </form>
-      <p className='form-note'>
+      <p className={styles.formNote}>
         <a href='/licenses.txt'>{t('contact-licenses')}</a>
       </p>
     </article>

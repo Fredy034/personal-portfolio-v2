@@ -1,6 +1,7 @@
 import PropTypes from 'prop-types';
 import { useTranslation } from 'react-i18next';
 import Icon from '../Icon';
+import styles from './Portfolio.module.css';
 
 const ProjectLinks = ({ project }) => {
   const { t } = useTranslation();
@@ -11,14 +12,14 @@ const ProjectLinks = ({ project }) => {
   ].filter((link) => link.url);
 
   return (
-    <ul className='project-links'>
+    <ul className={styles.projectLinks}>
       {links.map((link) => (
         <li key={link.icon}>
           <a
             href={link.url}
             target='_blank'
             rel='noopener noreferrer'
-            className='project-link'
+            className={styles.projectLink}
             aria-label={`${link.label}: ${project.title}`}
           >
             <Icon name={link.icon} />

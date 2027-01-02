@@ -71,6 +71,12 @@ npm test
 
 This command builds the site and checks the main tasks in a real browser: viewing projects, opening the résumé and getting in touch, plus accessibility in both themes. The tests live in `tests`.
 
+## Styles
+
+- `src/tokens.css` holds the colors of both themes, text sizes, corners and shadows. Change them there, not in each section.
+- `src/shared.css` holds the parts used by several sections, such as buttons, cards and tags.
+- Each section has its own `.module.css` file, so its classes cannot affect other sections.
+
 ## Security headers and licenses
 
 - `public/_headers` defines the security headers that Netlify sends. Its Content-Security-Policy only allows the site's own files, so a new external script, font, image or API needs a change there.
