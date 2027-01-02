@@ -1,4 +1,4 @@
-import './App.css';
+import styles from './App.module.css';
 import About from './Components/About/About';
 import Contact from './Components/Contact/Contact';
 import Curriculum from './Components/Curriculum/Curriculum';
@@ -14,12 +14,12 @@ import Skills from './Components/Skills/Skills';
 function App() {
   return (
     <main>
-      <div className='aside-container'>
+      <div className={styles.asideContainer}>
         <Sidebar isAvailable='limited' />
         <Options />
       </div>
       <PageProvider>
-        <div className='main-content'>
+        <div className={styles.mainContent}>
           <Navbar />
           <About />
           <Curriculum />

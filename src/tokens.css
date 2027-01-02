@@ -1,0 +1,137 @@
+/* Every color, size and shadow shared by more than one place. Names say what a value is for, not how it looks. */
+:root {
+  /* text that grows on larger screens */
+  --size-title: 24px;
+  --size-heading: 18px;
+  --size-name: 17px;
+  --size-subheading: 16px;
+  --size-control: 15px;
+  --size-body: 14px;
+  --size-small: 13px;
+  --size-caption: 12px;
+
+  /* text with the same size on every screen */
+  --size-input: 16px;
+  --size-card: 14px;
+  --size-meta: 13px;
+  --size-tab: 11px;
+
+  --font-family: 'Poppins', sans-serif;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* corners */
+  --radius-panel: 20px;
+  --radius-card: 14px;
+  --radius-control: 10px;
+  --radius-badge: 8px;
+
+  /* smallest comfortable area to tap */
+  --tap-size: 44px;
+  /* shared by the menu and the preferences bar on desktop */
+  --bar-height: 66px;
+
+  --transition-fast: 0.25s ease;
+  --transition-slow: 0.5s ease-in-out;
+}
+
+@media (min-width: 580px) {
+  :root {
+    --size-title: 32px;
+    --size-heading: 24px;
+    --size-name: 26px;
+    --size-subheading: 18px;
+    --size-body: 15px;
+    --size-small: 15px;
+  }
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* surfaces, from the back of the page to the front */
+  --page: hsl(0, 0%, 7%);
+  --surface: hsl(240, 2%, 12%);
+  --surface-icon: hsl(240, 2%, 13%);
+  --surface-card: linear-gradient(to bottom right, hsla(240, 1%, 18%, 0.251) 0%, hsla(240, 2%, 11%, 0) 100%), hsl(240, 2%, 13%);
+  --surface-strong: hsl(240, 1%, 17%);
+  --surface-menu: hsla(240, 1%, 17%, 0.92);
+  --surface-avatar: linear-gradient(to bottom right, hsl(240, 1%, 25%) 3%, hsl(0, 0%, 19%) 97%);
+
+  /* borders */
+  --border: hsl(0, 0%, 22%);
+  --border-icon: linear-gradient(to bottom right, hsl(0, 0%, 25%) 0%, hsla(0, 0%, 25%, 0) 50%);
+
+  /* text */
+  --text: hsl(0, 0%, 98%);
+  --text-muted: hsl(0, 0%, 84%);
+  --text-subtle: hsla(0, 0%, 84%, 0.7);
+
+  /* accent: only accent-text and accent-muted have enough contrast for text */
+  --accent-text: hsl(45, 100%, 72%);
+  --accent-muted: hsl(45, 54%, 58%);
+  --accent-line: linear-gradient(to right, hsl(45, 100%, 72%), hsl(35, 100%, 68%));
+  --accent-fill: var(--accent-line);
+  --accent-dot: hsl(45, 100%, 72%);
+  --on-accent: hsl(240, 2%, 12%);
+  --accent-hover: linear-gradient(135deg, hsla(45, 100%, 71%, 0.251) 0%, hsla(35, 100%, 68%, 0) 59.86%), hsl(240, 2%, 13%);
+  --accent-hover-border: linear-gradient(to bottom right, hsl(45, 100%, 71%) 0%, hsla(36, 100%, 69%, 0) 50%);
+
+  /* status */
+  --danger: hsl(0, 43%, 51%);
+  --available: rgb(77, 177, 87);
+
+  --shadow-small: -4px 8px 24px hsla(0, 0%, 0%, 0.25);
+  --shadow-float: 0 16px 30px hsla(0, 0%, 0%, 0.25);
+  --shadow-large: 0 24px 80px hsla(0, 0%, 0%, 0.25);
+}
+
+@media (min-width: 1024px) {
+  [data-theme='dark'] {
+    --shadow-small: -4px 8px 24px hsla(0, 0%, 0%, 0.125);
+    --shadow-float: 0 16px 30px hsla(0, 0%, 0%, 0.125);
+  }
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* surfaces, from the back of the page to the front */
+  --page: hsl(40, 20%, 92%);
+  --surface: hsl(40, 40%, 98%);
+  --surface-icon: hsl(40, 28%, 95%);
+  --surface-card: hsl(40, 28%, 95%);
+  --surface-strong: hsl(40, 20%, 90%);
+  --surface-menu: hsla(40, 40%, 98%, 0.94);
+  --surface-avatar: linear-gradient(to bottom right, hsl(40, 22%, 90%) 3%, hsl(40, 18%, 85%) 97%);
+
+  /* borders */
+  --border: hsl(40, 16%, 85%);
+  --border-icon: linear-gradient(to bottom right, hsl(40, 16%, 82%) 0%, hsl(40, 16%, 88%) 100%);
+
+  /* text */
+  --text: hsl(30, 8%, 12%);
+  --text-muted: hsl(30, 6%, 28%);
+  --text-subtle: hsl(30, 5%, 38%);
+
+  /* accent: only accent-text and accent-muted have enough contrast for text */
+  --accent-text: hsl(40, 100%, 25%);
+  --accent-muted: hsl(40, 80%, 25%);
+  --accent-line: linear-gradient(to right, hsl(45, 100%, 42%), hsl(35, 100%, 38%));
+  --accent-fill: linear-gradient(to right, hsl(45, 95%, 60%), hsl(38, 95%, 56%));
+  --accent-dot: hsl(45, 100%, 42%);
+  --on-accent: hsl(240, 2%, 12%);
+  --accent-hover: linear-gradient(135deg, hsla(45, 100%, 51%, 0.251) 0%, hsla(35, 100%, 68%, 0) 59.86%), hsl(240, 2%, 87%);
+  --accent-hover-border: linear-gradient(to bottom right, hsl(45, 100%, 51%) 0%, hsla(36, 100%, 69%, 0) 50%);
+
+  /* status */
+  --danger: hsl(0, 43%, 21%);
+  --available: rgb(77, 177, 87);
+
+  /* The dark theme shadows look like stains on light surfaces. */
+  --shadow-small: 0 1px 2px hsla(0, 0%, 0%, 0.05), 0 4px 14px hsla(0, 0%, 0%, 0.06);
+  --shadow-float: var(--shadow-small);
+  --shadow-large: var(--shadow-small);
+}

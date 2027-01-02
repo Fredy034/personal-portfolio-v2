@@ -1,11 +1,10 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import ArticleTitle from '../ArticleTitle';
-import '../ContactLinks.css';
 import FilterGroup from '../FilterGroup';
 import Icon from '../Icon';
 import { usePageContext } from '../usePageContext';
-import './Resources.css';
+import styles from './Resources.module.css';
 import { resourceCategories, resourcesData } from './resourcesData';
 
 const CATEGORY_ICONS = { frontend: 'code', design: 'palette', data: 'database', tools: 'wrench' };
@@ -38,12 +37,12 @@ const Resources = () => {
   };
 
   return (
-    <article className={`resources${activePage === 'resources' ? ' active' : ''}`}>
+    <article className={`panel${activePage === 'resources' ? ' active' : ''}`}>
       <header>
         <ArticleTitle>{t('resources-title')}</ArticleTitle>
       </header>
-      <p className='resource-text'>{t('resources-text-1')}</p>
-      <div className='resource-controls'>
+      <p className={styles.resourceText}>{t('resources-text-1')}</p>
+      <div className={styles.resourceControls}>
         <div className='form-field'>
           <label htmlFor='resource-search'>{t('resources-search')}</label>
           <input
@@ -65,7 +64,7 @@ const Resources = () => {
         {t('resources-results', { total: visibleResources.length })}
       </p>
       {visibleResources.length === 0 && (
-        <div className='resource-empty'>
+        <div className={styles.resourceEmpty}>
           <p>{t('resources-empty')}</p>
           <button type='button' className='button' onClick={clearFilters}>
             {t('resources-reset')}
@@ -77,16 +76,16 @@ const Resources = () => {
         if (resources.length === 0) return null;
 
         return (
-          <section key={id} className='resource-section'>
+          <section key={id} className={styles.resourceSection}>
             <div className='title-wrapper'>
               <div className='icon-box'>
                 <Icon name={CATEGORY_ICONS[id]} />
               </div>
               <h3 className='h3'>{t('resources-' + id)}</h3>
             </div>
-            <ul className='resource-grid'>
+            <ul className={styles.resourceGrid}>
               {resources.map((resource) => (
-                <li key={resource.url} className='card resource-card'>
+                <li key={resource.url} className={`card ${styles.resourceCard}`}>
                   <h4 className='h4'>
                     <a href={resource.url} target='_blank' rel='noopener noreferrer'>
                       {resource.name}

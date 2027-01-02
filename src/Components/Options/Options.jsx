@@ -3,7 +3,7 @@ import { savePreference } from '../../helpers/storage';
 import FilterGroup from '../FilterGroup';
 import Icon from '../Icon';
 import { useTheme } from '../useTheme';
-import './Options.css';
+import styles from './Options.module.css';
 
 // Each language is written in its own language, so its speakers recognise it.
 const LANGUAGES = [
@@ -21,10 +21,10 @@ const Options = () => {
   };
 
   return (
-    <section className='options' aria-label={t('options-label')}>
+    <section className={`panel ${styles.options}`} aria-label={t('options-label')}>
       <button
         type='button'
-        className='icon-box theme-switch'
+        className={`icon-box ${styles.themeSwitch}`}
         aria-label={t(theme === 'dark' ? 'options-theme-light' : 'options-theme-dark')}
         onClick={toggleTheme}
       >

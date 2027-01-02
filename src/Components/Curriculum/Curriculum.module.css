@@ -1,0 +1,175 @@
+.resumeHeader {
+  margin-bottom: 30px;
+}
+.resumeHeader :global(.article-title) {
+  margin-bottom: 20px;
+}
+
+/* education and experience  */
+.timeline {
+  margin-bottom: 30px;
+}
+.timelineList {
+  font-size: var(--size-body);
+  margin-left: 45px;
+}
+.timelineItem {
+  position: relative;
+}
+.timelineItem:not(:last-child) {
+  margin-bottom: 20px;
+}
+.timelineTitle {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 7px;
+}
+.timelineItemLink {
+  text-decoration: none;
+  transition: all ease-in-out 0.3s;
+}
+.timelineItemLink .timelineItemSubtitle {
+  color: var(--text-subtle);
+  font-size: var(--size-caption);
+  font-weight: var(--weight-light);
+}
+.timelineItemLink:hover .timelineItemSubtitle {
+  color: var(--accent-muted);
+  font-weight: var(--weight-regular);
+  text-decoration: underline;
+}
+.timelineItemTitle {
+  font-size: var(--size-body);
+  line-height: 1.3;
+}
+.timelineTitle > .dot {
+  width: 5px;
+  height: 5px;
+  background: var(--text-subtle);
+  border-radius: 50%;
+}
+.timelineTitle > .timelineItemSubtitle {
+  color: var(--text-subtle);
+  font-size: var(--size-caption);
+  font-weight: var(--weight-light);
+}
+.timelineYear,
+.timelinePlace {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent-muted);
+  font-size: var(--size-small);
+}
+.timelinePlace {
+  margin-bottom: 6px;
+}
+.timelineList span {
+  color: var(--accent-muted);
+  font-weight: var(--weight-regular);
+  line-height: 1.6;
+}
+.timelineItem:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: -25px;
+  left: -30px;
+  width: 1px;
+  height: calc(100% + 50px);
+  background: var(--border);
+}
+.timelineItem::after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: -33px;
+  height: 6px;
+  width: 6px;
+  background: var(--accent-line);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--border);
+}
+.timelineText {
+  color: var(--text-muted);
+  font-weight: var(--weight-light);
+  line-height: 1.6;
+}
+.skillsListExperience {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: var(--size-small);
+  font-weight: var(--weight-light);
+  line-height: 1.6;
+  display: inline-block;
+}
+.skillsListExperience strong {
+  font-weight: var(--weight-semibold);
+  margin-bottom: 4px;
+}
+
+.timelineTextList {
+  padding-left: 18px;
+}
+.timelineTextList li {
+  list-style-type: disc;
+  margin-bottom: 5px;
+}
+.courseItem {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 2px 14px;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.courseItem img {
+  grid-row: span 2;
+  background: var(--border-icon);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  width: 76px;
+  height: 32px;
+  padding: 6px 10px;
+  object-fit: contain;
+}
+.courseTitle {
+  color: var(--text);
+  font-size: var(--size-body);
+  line-height: 1.4;
+}
+.courseItem:hover .courseTitle {
+  text-decoration: underline;
+}
+.courseDate {
+  color: var(--accent-muted);
+  font-size: var(--size-meta);
+}
+.coursesToggleBtn {
+  margin-top: 18px;
+}
+
+/* responsive larger than 580px screen */
+@media (min-width: 580px) {
+  .timelineList {
+    margin-left: 65px;
+  }
+  .timelineItem:not(:last-child)::before {
+    left: -40px;
+  }
+  .timelineItem::after {
+    height: 8px;
+    width: 8px;
+    left: -43px;
+  }
+}
+
+/* responsive larger than 1250px screen */
+@media (min-width: 1250px) {
+  .timelineText {
+    max-width: 700px;
+  }
+}

@@ -1,0 +1,33 @@
+.contactIntro,
+.formNote,
+.formStatus {
+  color: var(--text-muted);
+  font-size: var(--size-body);
+  font-weight: var(--weight-light);
+  line-height: 1.6;
+}
+.contactIntro {
+  margin-bottom: 25px;
+}
+.formActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.formStatus {
+  margin-top: 15px;
+}
+.formStatus:empty {
+  display: none;
+}
+.formNote {
+  margin-top: 15px;
+}
+.formNote.formPrivacy {
+  margin: 0 0 15px;
+}
+.formNote a {
+  display: inline;
+  color: var(--accent-text);
+  text-decoration: underline;
+}

@@ -1,13 +1,13 @@
 import PropTypes from 'prop-types';
-import './FilterGroup.css';
+import styles from './FilterGroup.module.css';
 
 const FilterGroup = ({ label, options, value, onChange }) => (
-  <div className='filter-group' role='group' aria-label={label}>
+  <div className={styles.filterGroup} role='group' aria-label={label}>
     {options.map((option) => (
       <button
         key={option.id}
         type='button'
-        className='filter-option'
+        className={styles.filterOption}
         lang={option.lang}
         aria-pressed={value === option.id}
         onClick={() => onChange(option.id)}

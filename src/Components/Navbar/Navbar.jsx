@@ -2,20 +2,20 @@ import { useTranslation } from 'react-i18next';
 import Icon from '../Icon';
 import PageLink from '../PageLink';
 import { MENU_PAGES } from '../pages';
-import './Navbar.css';
+import styles from './Navbar.module.css';
 
 const Navbar = () => {
   const { t } = useTranslation();
 
   return (
-    <nav className='navbar' aria-label={t('navbar-label')}>
-      <ul className='navbar-list'>
+    <nav className={styles.navbar} aria-label={t('navbar-label')}>
+      <ul className={styles.navbarList}>
         {MENU_PAGES.map((page) => (
-          <li key={page.id} className='navbar-item'>
-            <PageLink page={page.id} className='navbar-link'>
+          <li key={page.id}>
+            <PageLink page={page.id} className={styles.navbarLink}>
               <Icon name={page.icon} />
-              <span className='navbar-short'>{t(page.shortLabel)}</span>
-              <span className='navbar-full'>{t(page.label)}</span>
+              <span className={styles.navbarShort}>{t(page.shortLabel)}</span>
+              <span className={styles.navbarFull}>{t(page.label)}</span>
             </PageLink>
           </li>
         ))}

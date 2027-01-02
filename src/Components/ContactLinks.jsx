@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import './ContactLinks.css';
+import styles from './ContactLinks.module.css';
 import Icon from './Icon';
 import PageLink from './PageLink';
 
@@ -7,7 +7,7 @@ const ContactLinks = () => {
   const { t } = useTranslation();
 
   return (
-    <div className='contact-links'>
+    <div className={styles.contactLinks}>
       <PageLink page='contact' className='button button-primary'>
         <Icon name='email' />
         {t('contact-link')}

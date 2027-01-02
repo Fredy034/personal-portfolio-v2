@@ -1,16 +1,16 @@
-.about .article-title {
+.about :global(.article-title) {
   margin-bottom: 15px;
 }
-.about-text {
-  color: var(--light-gray);
-  font-size: var(--fs-6);
-  font-weight: var(--fw-300);
+.aboutText {
+  color: var(--text-muted);
+  font-size: var(--size-body);
+  font-weight: var(--weight-light);
   line-height: 1.6;
 }
-.about-text p {
+.aboutText p {
   margin-bottom: 15px;
 }
-.about-actions {
+.aboutActions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
@@ -21,36 +21,36 @@
 .service {
   margin-bottom: 15px;
 }
-.service-title {
+.serviceTitle {
   margin-bottom: 20px;
 }
-.service-list {
+.serviceList {
   display: grid;
   grid-template-columns: 1fr;
   gap: 20px;
 }
-.service-item {
+.serviceItem {
   display: flex;
   align-items: flex-start;
   gap: 16px;
 }
-.service-item .icon-box {
+.serviceItem :global(.icon-box) {
   flex-shrink: 0;
 }
-.service-item-title {
+.serviceItemTitle {
   margin-bottom: 7px;
 }
 
 /* responsive larger than 580px screen */
 @media (min-width: 580px) {
-  .about .article-title {
+  .about :global(.article-title) {
     margin-bottom: 20px;
   }
 }
 
 /* responsive larger than 1024px screen */
 @media (min-width: 1024px) {
-  .service-list {
+  .serviceList {
     grid-template-columns: 1fr 1fr;
     gap: 20px 25px;
   }

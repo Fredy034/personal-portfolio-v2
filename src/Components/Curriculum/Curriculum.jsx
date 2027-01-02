@@ -5,7 +5,7 @@ import ArticleTitle from '../ArticleTitle';
 import Icon from '../Icon';
 import ResumeLink from '../ResumeLink';
 import { usePageContext } from '../usePageContext';
-import './Curriculum.css';
+import styles from './Curriculum.module.css';
 import { CoursesData, EducationData, ExperienceData } from './curriculumData';
 
 const Curriculum = () => {
@@ -19,12 +19,12 @@ const Curriculum = () => {
   const visibleCourses = showAllCourses ? Courses : Courses.filter((course) => course.featured);
 
   return (
-    <article className={`resume${activePage === 'curriculum' ? ' active' : ''}`}>
-      <header className='resume-header'>
+    <article className={`panel${activePage === 'curriculum' ? ' active' : ''}`}>
+      <header className={styles.resumeHeader}>
         <ArticleTitle>{t('curriculum-title')}</ArticleTitle>
         <ResumeLink />
       </header>
-      <section className='timeline'>
+      <section className={styles.timeline}>
         <div className='title-wrapper'>
           <div className='icon-box'>
             <Icon name='briefcase' />
@@ -32,45 +32,45 @@ const Curriculum = () => {
           <h3 className='h3'>{t('curriculum-subtitle-2')}</h3>
         </div>
 
-        <ol className='timeline-list'>
+        <ol className={styles.timelineList}>
           {Experience.slice()
             .reverse()
             .map((experience) => (
-              <li key={experience.id} className='timeline-item'>
-                <div className='timeline-title'>
-                  <h4 className='h4 timeline-item-title'>{experience.title}</h4>
-                  <span className='dot'></span>
+              <li key={experience.id} className={styles.timelineItem}>
+                <div className={styles.timelineTitle}>
+                  <h4 className={`h4 ${styles.timelineItemTitle}`}>{experience.title}</h4>
+                  <span className={styles.dot}></span>
                   {experience.link ? (
                     <a
                       href={experience.link}
                       target='_blank'
                       rel='noopener noreferrer'
-                      className='timeline-item-link'
+                      className={styles.timelineItemLink}
                     >
-                      <span className='timeline-item-subtitle'>{experience.company}</span>
+                      <span className={styles.timelineItemSubtitle}>{experience.company}</span>
                     </a>
                   ) : (
-                    <span className='timeline-item-subtitle'>{experience.company}</span>
+                    <span className={styles.timelineItemSubtitle}>{experience.company}</span>
                   )}
                 </div>
-                <div className='timeline-year'>
+                <div className={styles.timelineYear}>
                   <Icon name='calendar' />
                   <span>{experience.date}</span>
                 </div>
                 {experience.place && (
-                  <div className='timeline-place'>
+                  <div className={styles.timelinePlace}>
                     <span>
                       {experience.place} - {experience.modality}
                     </span>
                   </div>
                 )}
-                <ul className='timeline-text timeline-text-list'>
+                <ul className={`${styles.timelineText} ${styles.timelineTextList}`}>
                   {experience.description.split('\n').map((line) => (
                     <li key={line}>{line.trim()}</li>
                   ))}
                 </ul>
                 {experience.skills && experience.skills.length > 0 && (
-                  <p className='skills-list-experience'>
+                  <p className={styles.skillsListExperience}>
                     <strong>{t('curriculum-skills')}:</strong> {experience.skills.join(', ')}
                   </p>
                 )}
@@ -79,7 +79,7 @@ const Curriculum = () => {
         </ol>
       </section>
 
-      <section className='timeline'>
+      <section className={styles.timeline}>
         <div className='title-wrapper'>
           <div className='icon-box'>
             <Icon name='book' />
@@ -87,32 +87,32 @@ const Curriculum = () => {
           <h3 className='h3'>{t('curriculum-subtitle-1')}</h3>
         </div>
 
-        <ol className='timeline-list'>
+        <ol className={styles.timelineList}>
           {Education.map((education) => (
-            <li key={education.id} className='timeline-item'>
-              <div className='timeline-title'>
-                <h4 className='h4 timeline-item-title'>{education.title}</h4>
-                <span className='dot'></span>
+            <li key={education.id} className={styles.timelineItem}>
+              <div className={styles.timelineTitle}>
+                <h4 className={`h4 ${styles.timelineItemTitle}`}>{education.title}</h4>
+                <span className={styles.dot}></span>
                 {education.link ? (
                   <a
                     href={education.link}
                     target='_blank'
                     rel='noopener noreferrer'
-                    className='timeline-item-link'
+                    className={styles.timelineItemLink}
                   >
-                    <span className='timeline-item-subtitle'>{education.school}</span>
+                    <span className={styles.timelineItemSubtitle}>{education.school}</span>
                   </a>
                 ) : (
-                  <span className='timeline-item-subtitle'>{education.school}</span>
+                  <span className={styles.timelineItemSubtitle}>{education.school}</span>
                 )}
               </div>
-              <div className='timeline-year'>
+              <div className={styles.timelineYear}>
                 <Icon name='calendar' />
                 <span>{education.date}</span>
               </div>
-              <p className='timeline-text'>{education.description}</p>
+              <p className={styles.timelineText}>{education.description}</p>
               {education.professionalCard && (
-                <p className='timeline-text'>
+                <p className={styles.timelineText}>
                   {t('curriculum-professional-card')}: {education.professionalCard}
                 </p>
               )}
@@ -121,7 +121,7 @@ const Curriculum = () => {
         </ol>
       </section>
 
-      <section className='timeline'>
+      <section className={styles.timeline}>
         <div className='title-wrapper'>
           <div className='icon-box'>
             <Icon name='laptop' />
@@ -129,13 +129,13 @@ const Curriculum = () => {
           <h3 className='h3'>{t('curriculum-subtitle-3')}</h3>
         </div>
 
-        <ul className='course-list' id='certification-courses'>
+        <ul id='certification-courses'>
           {visibleCourses.map((course) => (
             <li key={course.url}>
-              <a href={course.url} target='_blank' rel='noopener noreferrer' className='course-item'>
+              <a href={course.url} target='_blank' rel='noopener noreferrer' className={styles.courseItem}>
                 <img src={course.image} alt='' width='76' height='32' />
-                <span className='course-title'>{course.title}</span>
-                <span className='course-date'>
+                <span className={styles.courseTitle}>{course.title}</span>
+                <span className={styles.courseDate}>
                   {course.provider} · {course.date}
                 </span>
               </a>
@@ -145,7 +145,7 @@ const Curriculum = () => {
         {Courses.length > visibleCourses.length || showAllCourses ? (
           <button
             type='button'
-            className='button courses-toggle-btn'
+            className={`button ${styles.coursesToggleBtn}`}
             aria-expanded={showAllCourses}
             aria-controls='certification-courses'
             onClick={() => setShowAllCourses((prev) => !prev)}
