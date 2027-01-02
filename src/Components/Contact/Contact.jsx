@@ -66,6 +66,9 @@ const Contact = () => {
           {t('contact-note')} <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
         </p>
       </form>
+      <p className='form-note'>
+        <a href='/licenses.txt'>{t('contact-licenses')}</a>
+      </p>
     </article>
   );
 };

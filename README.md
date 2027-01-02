@@ -17,6 +17,7 @@ This repository contains the source code for my personal portfolio website, show
 - [react-i18next](https://react.i18next.com/) for internationalization
 - CSS for styling
 - Icons from [Font Awesome Free](https://fontawesome.com/license/free) (CC BY 4.0), stored in `src/Components/iconPaths.js`
+- [Poppins](https://github.com/itfoundry/Poppins) font (OFL 1.1), stored in `src/fonts`
 
 ## Getting Started
 
@@ -60,3 +61,9 @@ npm run lint
 ```
 
 This command runs ESLint to check for code style issues.
+
+## Security headers and licenses
+
+- `public/_headers` defines the security headers that Netlify sends. Its Content-Security-Policy only allows the site's own files, so a new external script, font, image or API needs a change there.
+- `public/licenses.txt` holds the notices of third-party work included in the site. Update it when a production dependency, the font or the icon set changes.
+- Each pull request runs lint, build and `npm audit` (`.github/workflows/ci.yml`).

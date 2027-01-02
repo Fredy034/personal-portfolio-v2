@@ -81,6 +81,7 @@
   "contact-text": "Write to me about a job opportunity or a project. I work full time, so I take on side projects that do not need full-time attention.",
   "contact-name": "Full name",
   "contact-message": "Message",
+  "contact-licenses": "Third-party licenses",
   "contact-copy": "Copy Fredy’s email",
   "contact-status-opened": "Check your email app and send the message from there. If it did not open, write to me at {{email}}.",
   "contact-status-copied": "Email copied: {{email}}",
