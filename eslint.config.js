@@ -28,4 +28,9 @@ export default defineConfig([
       'react/jsx-no-target-blank': 'off',
     },
   },
+  {
+    // Playwright fixtures receive a callback named `use`, which is not React's hook.
+    files: ['tests/**'],
+    rules: { 'react-hooks/rules-of-hooks': 'off' },
+  },
 ])
