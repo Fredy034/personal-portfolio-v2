@@ -1,12 +1,15 @@
 import { ProjectsData } from '../src/Components/Portfolio/portfolioData.js';
 import { expect, test } from './fixtures.js';
 
+const getProjects = (page) =>
+  page.getByRole('listitem').filter({ has: page.getByRole('heading', { level: 3 }) });
+
 test.beforeEach(async ({ openSection }) => {
   await openSection('portfolio');
 });
 
 test('every project shows its links without hovering', async ({ page }) => {
-  const projects = page.locator('.project-item');
+  const projects = getProjects(page);
   await expect(projects).toHaveCount(ProjectsData.length);
 
   for (const [index, project] of ProjectsData.entries()) {
@@ -24,7 +27,7 @@ test('every project shows its links without hovering', async ({ page }) => {
 });
 
 test('a project link opens in a new tab', async ({ page }) => {
-  const link = page.locator('.project-item').first().getByRole('link').first();
+  const link = getProjects(page).first().getByRole('link').first();
   const [popup] = await Promise.all([page.waitForEvent('popup'), link.click()]);
 
   await expect(popup).toHaveURL(await link.getAttribute('href'));
@@ -37,7 +40,7 @@ test('filters show only the chosen type of project', async ({ page, texts }) => 
   await mobile.click();
 
   await expect(mobile).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.locator('.project-item')).toHaveCount(
+  await expect(getProjects(page)).toHaveCount(
     ProjectsData.filter((project) => project.type === 'mobile').length,
   );
 });

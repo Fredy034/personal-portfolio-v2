@@ -22,20 +22,20 @@ test('the form opens an email with the name and message filled in', async ({ pag
   expect(email.protocol + email.pathname).toBe(`mailto:${EMAIL}`);
   expect(email.searchParams.get('subject')).toBe(`${texts['contact-email-subject']} Ana & Co`);
   expect(email.searchParams.get('body')).toBe('Hola\r\n¿Hablamos?');
-  await expect(page.locator('.form-status')).toHaveText(texts['contact-status-opened'].replace('{{email}}', EMAIL));
+  await expect(page.getByRole('status')).toHaveText(texts['contact-status-opened'].replace('{{email}}', EMAIL));
 });
 
 test('an empty form asks for the name and does not open an email', async ({ page, texts }) => {
   await page.getByRole('button', { name: texts['contact-button'] }).click();
 
   await expect(page.getByLabel(texts['contact-name'])).toBeFocused();
-  await expect(page.locator('.form-status')).toBeEmpty();
+  await expect(page.getByRole('status')).toHaveCount(0);
 });
 
 test('the email address can be copied', async ({ page, context, texts }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await page.getByRole('button', { name: texts['contact-copy'] }).click();
 
-  await expect(page.locator('.form-status')).toHaveText(texts['contact-status-copied'].replace('{{email}}', EMAIL));
+  await expect(page.getByRole('status')).toHaveText(texts['contact-status-copied'].replace('{{email}}', EMAIL));
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(EMAIL);
 });

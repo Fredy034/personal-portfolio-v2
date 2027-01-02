@@ -10,7 +10,7 @@ for (const theme of ['light', 'dark']) {
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(`/portfolio/${id}`);
       await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
-      await expect(page.locator('article.active')).toBeVisible();
+      await expect(page.getByRole('article')).toBeVisible();
 
       const { violations } = await new AxeBuilder({ page }).analyze();
       expect(violations.map(({ id: rule, nodes }) => `${rule}: ${nodes.map((node) => node.target)}`)).toEqual([]);
