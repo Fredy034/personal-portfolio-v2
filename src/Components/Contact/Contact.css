@@ -23,6 +23,9 @@
 .form-note {
   margin-top: 15px;
 }
+.form-note.form-privacy {
+  margin: 0 0 15px;
+}
 .form-note a {
   display: inline;
   color: var(--orange-yellow-crayola);

@@ -62,11 +62,20 @@ npm run lint
 
 This command runs ESLint to check for code style issues.
 
+### Testing
+
+```bash
+npx playwright install --only-shell chromium # only the first time
+npm test
+```
+
+This command builds the site and checks the main tasks in a real browser: viewing projects, opening the résumé and getting in touch, plus accessibility in both themes. The tests live in `tests`.
+
 ## Security headers and licenses
 
 - `public/_headers` defines the security headers that Netlify sends. Its Content-Security-Policy only allows the site's own files, so a new external script, font, image or API needs a change there.
 - `public/licenses.txt` holds the notices of third-party work included in the site. Update it when a production dependency, the font or the icon set changes.
-- Each pull request runs lint, build and `npm audit` (`.github/workflows/ci.yml`).
+- Each pull request runs lint, build, tests and `npm audit` (`.github/workflows/ci.yml`).
 
 ## Copyright
 

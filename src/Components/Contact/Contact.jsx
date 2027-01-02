@@ -3,10 +3,10 @@ import { useTranslation } from 'react-i18next';
 import ArticleTitle from '../ArticleTitle';
 import '../ContactLinks.css';
 import Icon from '../Icon';
+import PageLink from '../PageLink';
 import { usePageContext } from '../usePageContext';
 import './Contact.css';
-
-const EMAIL = 'fredy034@hotmail.com';
+import { EMAIL } from './email';
 
 const Contact = () => {
   const { t } = useTranslation();
@@ -49,6 +49,9 @@ const Contact = () => {
           <label htmlFor='contact-message'>{t('contact-message')}</label>
           <textarea id='contact-message' name='message' className='form-input' required></textarea>
         </div>
+        <p className='form-note form-privacy'>
+          {t('contact-privacy')} <PageLink page='privacy'>{t('privacy-title')}</PageLink>.
+        </p>
         <div className='form-actions'>
           <button className='button button-primary' type='submit'>
             <Icon name='send' />
