@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import Icon from '../Icon';
 import PageLink from '../PageLink';
-import { PAGES } from '../pages';
+import { MENU_PAGES } from '../pages';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -10,7 +10,7 @@ const Navbar = () => {
   return (
     <nav className='navbar' aria-label={t('navbar-label')}>
       <ul className='navbar-list'>
-        {PAGES.map((page) => (
+        {MENU_PAGES.map((page) => (
           <li key={page.id} className='navbar-item'>
             <PageLink page={page.id} className='navbar-link'>
               <Icon name={page.icon} />
