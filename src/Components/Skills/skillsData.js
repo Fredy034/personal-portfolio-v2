@@ -75,8 +75,8 @@ const SkillsData = [
     logoLight: '/assets/skills/azure-devops.svg',
     logoDark: '/assets/skills/azure-devops.svg',
     description: {
-      es: 'Lo usé en Postobón durante el desarrollo de la aplicación interna Gestión de Necesidades TI.',
-      en: 'I used it at Postobón while building the internal IT Requirements Management application.',
+      es: 'Lo usé en Postobón durante el desarrollo de una aplicación interna para gestionar solicitudes de TI.',
+      en: 'I used it at Postobón while building an internal application for managing IT requests.',
     },
   },
 ];
