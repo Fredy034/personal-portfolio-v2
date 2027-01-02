@@ -67,3 +67,9 @@ This command runs ESLint to check for code style issues.
 - `public/_headers` defines the security headers that Netlify sends. Its Content-Security-Policy only allows the site's own files, so a new external script, font, image or API needs a change there.
 - `public/licenses.txt` holds the notices of third-party work included in the site. Update it when a production dependency, the font or the icon set changes.
 - Each pull request runs lint, build and `npm audit` (`.github/workflows/ci.yml`).
+
+## Copyright
+
+© 2024-2027 Fredy Quintero. All rights reserved. The code is public for viewing only: you may not copy, modify or distribute the code, texts or images without written permission.
+
+Third-party work included in the site keeps its own license, listed in `public/licenses.txt`. Brand names and logos belong to their owners.

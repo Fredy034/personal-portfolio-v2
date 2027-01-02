@@ -7,8 +7,8 @@ const WorkData = [
       es: 'Aplicaciones empresariales',
     },
     text: {
-      en: 'At Postobón I build and maintain internal applications with Angular, .NET, and SQL Server, including A Tu Servicio, the company’s IT service management platform.',
-      es: 'En Postobón desarrollo y mantengo aplicaciones internas con Angular, .NET y SQL Server, entre ellas A Tu Servicio, la plataforma de gestión de servicios TI.',
+      en: 'At Postobón I build and maintain internal applications with Angular, .NET, and SQL Server, including the company’s IT service management platform.',
+      es: 'En Postobón desarrollo y mantengo aplicaciones internas con Angular, .NET y SQL Server, entre ellas la plataforma de gestión de servicios TI.',
     },
     page: 'curriculum',
     link: {
